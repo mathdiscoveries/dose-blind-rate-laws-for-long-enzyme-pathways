@@ -1,0 +1,606 @@
+{
+  "schema_version": 2,
+  "discipline": "math-bio",
+  "sources_sha256": "2dbe91e38a771924ddc2d1b6ef961741936488109ad15418a6edd6a9879a7276",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 757,
+    "specification_definitions": 29,
+    "compared_theorems": 7,
+    "supporting": 750,
+    "note": "DoseUniformReductionLongEnzymaticPathwaysExactLaw/Verify.lean runs #print axioms on 757 declarations: the 7 library theorems that prove the statements compared in Challenge.lean and 750 other theorems and lemmas. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. Words of this record were corrected after the audit with AI systems of OpenAI. Each new passage was read in a fresh session that had not written it, the last by OpenAI."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "For all admissible kinetic constants, the law f(u) = f_tQ(r^2 u) belongs to F and the stage plan N_L = ceil(r^2 L) satisfies N_L = r^2 L + o(sqrt(L)). Together they reproduce the output uniformly over all doses.",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.exact_reduction",
+      "lean_statement_sha256": "5f6ee70e34f783377448ad68e6f5db947e2f8036c1275510e0023c1d55e89bbd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.exact_reduction_nonvacuous",
+      "justification": "For every kinetic tuple k : Kin (k_on, k_cat, E > 0, k_off >= 0), exact_reduction proves IsLaw (fun u => k.fTQ (k.rsq * u)), IsPlan (fun L => ⌈k.rsq * L⌉₊), HasDensity (fun L => ⌈k.rsq * L⌉₊) k.rsq, and Tendsto (fun L => worstErr k (fun u => k.fTQ (k.rsq * u)) L ⌈k.rsq * L⌉₊) atTop (𝓝 0), matching C1 at full strength with no cited published theorem as a premise."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "\"r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), in (1,2]\" and \"f_tQ is in F, is strictly concave, f_tQ'(0) = c, f_tQ''(0) = -2cK_M/(K_M+E)^2.\"",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants",
+      "lean_statement_sha256": "0a618430dd96a401588ec229c1fa1b7444911040d64b8b7d3a43c1d3dc7582b3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.constants_nonvacuous",
+      "justification": "For every k : Kin, constants proves 1 < k.rsq ∧ k.rsq ≤ 2, IsLaw k.fTQ, StrictConcaveOn ℝ (Ici 0) k.fTQ, slope0 k.fTQ = k.c, and curv0 k.fTQ = -(2 * k.c * k.KM) / (k.KM + k.E) ^ 2, matching the definitions of Kin.rsq, Kin.fTQ, and C2 verbatim with no cited published theorem as a premise."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "For every x > 1 the equation defining lambda_x has exactly one solution in (1,inf); it satisfies lambda_x > lambda_0(x), equivalently W(x) > D_0(x). For every lambda >= lambda_0(x), sup_{R>0, z real} [P(z/sqrt(x), lambda R/x) - P(z,R)] = 1 - 1/lambda.",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+      "lean_statement_sha256": "6be11052310ae14c81095cd0ab1191b604c8fbf8f0e294fba108ccce1f71265c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.kernel_theorem_nonvacuous",
+      "justification": "For every real x > 1, kernel_theorem proves 0 < delta x ∧ delta x < 1, ∃! l, IsLam x l, IsLam x (lam x), lam0 x < lam x, delta x < W x, and for every l ≥ lam0 x, IsLUB {d | ∃ R z : ℝ, 0 < R ∧ d = P (z / Real.sqrt x) (l * R / x) - P z R} (1 - 1 / l), matching C3 at full strength (and proving genuine IsLUB) with no cited published theorem as a premise."
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "For f in F and any stage plan N, sup_{S0>0} E_L(f,N;S0) -> 0 as L -> inf if and only if N_L = r^2 L + o(sqrt(L)) and f(u) = f_tQ(r^2 u) for every u >= 0. [Theorem context: For every x > 1 the equation for lambda_x has exactly one solution in (1,infinity). For all kinetic constants: (1) For f in F and any stage plan N, the supremum over S0 > 0 of E_L(f,N_L;S0) tends to 0 as L -> infinity if and only if N_L = r^2 L + o(sqrt(L)) and f(u) = f_tQ(r^2 u) for all u >= 0. (2) For rho > 0 and any stage plan with N_L = rho L + o(sqrt(L)), W(rho/r^2) is the least value of U(f,N) over f in F and also the least value of e(f,N) over f in F. The law f(u) = f_tQ(Lambda rho u)/Lambda is in F, and its U is W(rho/r^2). (3) For such rho and N and f in F concave on [0,infinity) with f'(0) = rho c, U(f,N) is the maximum of e(f,N) and of the supremum over theta > 1/c of 1 - min(a,b_f)/max(a,b_f) at theta, read as 1 if b_f(theta) is infinite. For such f, U(f,N) = W(rho/r^2) if and only if f''(0) = Lambda rho^2 f_tQ''(0) and, for all theta > 1/c, b_f(theta) is finite and 1 - W(rho/r^2) <= b_f(theta)/a(theta) <= 1/(1 - W(rho/r^2)). Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. The full mass-action model has L >= 1 identical enzymes, dose S0 > 0 and final product S_L. The reduced chain has n >= 1 one-variable stages, all with the law f in F, the same dose, and final product x_n. The error E_L(f,n;S0) is the supremum of |S_L(t) - x_n(t)|/S0 over t >= 0. A stage plan N gives N_L >= 1 for each L >= 1. e(f,N) is the supremum over S0 > 0 of the upper limit of E_L(f,N_L;S0) as L -> infinity, and U(f,N) is the upper limit as L -> infinity of the supremum over S0 > 0 of E_L(f,N_L;S0). Phi is the standard normal distribution function, P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for q != 0 and P(z,0) = Phi(z). For x > 1, lambda_x is the solution l in (1,infinity) of: the supremum of P(z,R) - P(z/sqrt(x), l R/x) over R > 0 and real z equals 1 - 1/l. W(x) = 1 - 1/lambda_x for x > 1, W(1) = 0, W(x) = W(1/x) for 0 < x < 1. Lambda = lambda_{r^2/rho} if rho < r^2, 1 if rho = r^2, and 1/lambda_{rho/r^2} if rho > r^2. For theta > 1/c, a(theta) is the supremum of theta f_tQ(w) - w over w >= 0, and b_f(theta) is the supremum of theta f(w/rho) - w over w >= 0, possibly infinite.]",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "lean_statement_sha256": "48797d38b5644ba60069c557ff412d4e92db7a9709c91bd67ea8743bb6f91b0e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 1 of dose_uniform_reduction proves for all k : Kin, f with IsLaw f, and N with IsPlan N that Tendsto (fun L => worstErr k f L (N L)) atTop (𝓝 0) ↔ HasDensity N k.rsq ∧ ∀ u, 0 ≤ u → f u = k.fTQ (k.rsq * u), matching C4 at full strength with no cited published theorem as a premise. Outer binder count is 0 (witness_coverage inapplicable), and Sanity.dose_uniform_reduction_nonvacuous and Sanity.uniform_exactness_condition_holds witness all inner quantifiers."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "For every rho > 0 and every stage plan with N_L = rho L + o(sqrt(L)), min_{f in F} U(f,N) = W(rho/r^2), attained by f(u) = f_tQ(Lambda rho u)/Lambda. [Theorem context: For every x > 1 the equation for lambda_x has exactly one solution in (1,infinity). For all kinetic constants: (1) For f in F and any stage plan N, the supremum over S0 > 0 of E_L(f,N_L;S0) tends to 0 as L -> infinity if and only if N_L = r^2 L + o(sqrt(L)) and f(u) = f_tQ(r^2 u) for all u >= 0. (2) For rho > 0 and any stage plan with N_L = rho L + o(sqrt(L)), W(rho/r^2) is the least value of U(f,N) over f in F and also the least value of e(f,N) over f in F. The law f(u) = f_tQ(Lambda rho u)/Lambda is in F, and its U is W(rho/r^2). (3) For such rho and N and f in F concave on [0,infinity) with f'(0) = rho c, U(f,N) is the maximum of e(f,N) and of the supremum over theta > 1/c of 1 - min(a,b_f)/max(a,b_f) at theta, read as 1 if b_f(theta) is infinite. For such f, U(f,N) = W(rho/r^2) if and only if f''(0) = Lambda rho^2 f_tQ''(0) and, for all theta > 1/c, b_f(theta) is finite and 1 - W(rho/r^2) <= b_f(theta)/a(theta) <= 1/(1 - W(rho/r^2)). Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. The full mass-action model has L >= 1 identical enzymes, dose S0 > 0 and final product S_L. The reduced chain has n >= 1 one-variable stages, all with the law f in F, the same dose, and final product x_n. The error E_L(f,n;S0) is the supremum of |S_L(t) - x_n(t)|/S0 over t >= 0. A stage plan N gives N_L >= 1 for each L >= 1. e(f,N) is the supremum over S0 > 0 of the upper limit of E_L(f,N_L;S0) as L -> infinity, and U(f,N) is the upper limit as L -> infinity of the supremum over S0 > 0 of E_L(f,N_L;S0). Phi is the standard normal distribution function, P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for q != 0 and P(z,0) = Phi(z). For x > 1, lambda_x is the solution l in (1,infinity) of: the supremum of P(z,R) - P(z/sqrt(x), l R/x) over R > 0 and real z equals 1 - 1/l. W(x) = 1 - 1/lambda_x for x > 1, W(1) = 0, W(x) = W(1/x) for 0 < x < 1. Lambda = lambda_{r^2/rho} if rho < r^2, 1 if rho = r^2, and 1/lambda_{rho/r^2} if rho > r^2. For theta > 1/c, a(theta) is the supremum of theta f_tQ(w) - w over w >= 0, and b_f(theta) is the supremum of theta f(w/rho) - w over w >= 0, possibly infinite.]",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "lean_statement_sha256": "48797d38b5644ba60069c557ff412d4e92db7a9709c91bd67ea8743bb6f91b0e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 2 of dose_uniform_reduction proves for all k : Kin, ρ > 0, and N with IsPlan N and HasDensity N ρ that W (ρ / k.rsq) is IsLeast of both {y | ∃ f, IsLaw f ∧ y = uErr k f N} and {y | ∃ f, IsLaw f ∧ y = eFix k f N}, that f_ρ(u) = k.fTQ (Lam k ρ * ρ * u) / Lam k ρ satisfies IsLaw, and that uErr k f_ρ N = W (ρ / k.rsq), matching C5 and the summary equality of fixed-dose and uniform minima at full strength with no cited published theorem as a premise."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "Let N_L = rho L + o(sqrt(L)) and let f in F be concave with f'(0) = rho c. Then U(f,N) = max{ e(f,N), sup_{theta>1/c} [1 - min(a(theta),b_f(theta))/max(a(theta),b_f(theta))] }, the bracket being read as 1 if b_f(theta) = +infinity. Such an f attains the minimum in (2) if and only if f''(0) = Lambda rho^2 f_tQ''(0) and 1 - W(rho/r^2) <= b_f(theta)/a(theta) <= 1/(1 - W(rho/r^2)) for every theta > 1/c. [Theorem context: For every x > 1 the equation for lambda_x has exactly one solution in (1,infinity). For all kinetic constants: (1) For f in F and any stage plan N, the supremum over S0 > 0 of E_L(f,N_L;S0) tends to 0 as L -> infinity if and only if N_L = r^2 L + o(sqrt(L)) and f(u) = f_tQ(r^2 u) for all u >= 0. (2) For rho > 0 and any stage plan with N_L = rho L + o(sqrt(L)), W(rho/r^2) is the least value of U(f,N) over f in F and also the least value of e(f,N) over f in F. The law f(u) = f_tQ(Lambda rho u)/Lambda is in F, and its U is W(rho/r^2). (3) For such rho and N and f in F concave on [0,infinity) with f'(0) = rho c, U(f,N) is the maximum of e(f,N) and of the supremum over theta > 1/c of 1 - min(a,b_f)/max(a,b_f) at theta, read as 1 if b_f(theta) is infinite. For such f, U(f,N) = W(rho/r^2) if and only if f''(0) = Lambda rho^2 f_tQ''(0) and, for all theta > 1/c, b_f(theta) is finite and 1 - W(rho/r^2) <= b_f(theta)/a(theta) <= 1/(1 - W(rho/r^2)). Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. The full mass-action model has L >= 1 identical enzymes, dose S0 > 0 and final product S_L. The reduced chain has n >= 1 one-variable stages, all with the law f in F, the same dose, and final product x_n. The error E_L(f,n;S0) is the supremum of |S_L(t) - x_n(t)|/S0 over t >= 0. A stage plan N gives N_L >= 1 for each L >= 1. e(f,N) is the supremum over S0 > 0 of the upper limit of E_L(f,N_L;S0) as L -> infinity, and U(f,N) is the upper limit as L -> infinity of the supremum over S0 > 0 of E_L(f,N_L;S0). Phi is the standard normal distribution function, P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for q != 0 and P(z,0) = Phi(z). For x > 1, lambda_x is the solution l in (1,infinity) of: the supremum of P(z,R) - P(z/sqrt(x), l R/x) over R > 0 and real z equals 1 - 1/l. W(x) = 1 - 1/lambda_x for x > 1, W(1) = 0, W(x) = W(1/x) for 0 < x < 1. Lambda = lambda_{r^2/rho} if rho < r^2, 1 if rho = r^2, and 1/lambda_{rho/r^2} if rho > r^2. For theta > 1/c, a(theta) is the supremum of theta f_tQ(w) - w over w >= 0, and b_f(theta) is the supremum of theta f(w/rho) - w over w >= 0, possibly infinite.]",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "lean_statement_sha256": "48797d38b5644ba60069c557ff412d4e92db7a9709c91bd67ea8743bb6f91b0e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 3 of dose_uniform_reduction proves for all k : Kin, ρ > 0, N with IsPlan N and HasDensity N ρ, and f with IsLaw f, ConcaveOn ℝ (Ici 0) f, and slope0 f = ρ * k.c that uErr k f N = max (eFix k f N) (sSup {y | ∃ θ : ℝ, 1 / k.c < θ ∧ y = respGap k f ρ θ}) (where respGap returns 1 when ¬ BddAbove (respSet f ρ θ)), and that uErr k f N = W (ρ / k.rsq) ↔ curv0 f = Lam k ρ * ρ ^ 2 * curv0 k.fTQ ∧ ∀ θ > 1 / k.c, BddAbove (respSet f ρ θ) ∧ 1 - W (ρ / k.rsq) ≤ bResp f ρ θ / aResp k θ ∧ bResp f ρ θ / aResp k θ ≤ 1 / (1 - W (ρ / k.rsq)), matching C6 at full strength with no cited published theorem as a premise."
+    },
+    {
+      "id": "S1",
+      "is_main": false,
+      "informal_statement": "The two models have exactly one solution, and the error at one dose is a least upper bound.",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed",
+      "lean_statement_sha256": "38e33b57e4adb22029393b699b222b92c296ea31cead29c6e781dd2394c905b5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.models_well_posed_nonvacuous",
+      "justification": "For all k : Kin, S0 > 0, L ≥ 1, f with IsLaw f, and n ≥ 1, models_well_posed proves existence of solutions S, C, x satisfying IsFull k L S0 S C and IsRed f n S0 x, uniqueness on all active indices for t ≥ 0 (without requiring nonnegativity/boundedness in IsFull), IsLUB {y | ∃ t ≥ 0, y = |S L t - x n t| / S0} (err k f L n S0), and err k f L n S0 ≤ 1, matching S1 at full strength with no cited published theorem as a premise."
+    },
+    {
+      "id": "S2",
+      "is_main": false,
+      "informal_statement": "Recall that E_L<=1, so U<=1, and U>=e.",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined",
+      "lean_statement_sha256": "7c87901d0f37a7e0995e6dddec7a771be7eea5aeb23df1220d025ba2d25d810f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.errors_well_defined_nonvacuous",
+      "justification": "For all k : Kin and f with IsLaw f, errors_well_defined proves for all L, n ≥ 1 that worstErr k f L n is the IsLUB of |S L t - x n t| / S0 over S0 > 0, solutions, and t ≥ 0 and lies in [0, 1], and for every stage plan N that eFix k f N is the IsLUB of the fixed-dose limsups over S0 > 0 and 0 ≤ eFix k f N ≤ uErr k f N ≤ 1, matching S2 at full strength with no cited published theorem as a premise."
+    },
+    {
+      "id": "S3",
+      "is_main": false,
+      "informal_statement": "The number `a(θ)` is a finite least upper bound and positive. For `ρ > 0` and `f` in F with `f'(0) = ρc`, `b_f(θ)` is positive if it is finite, and the bracket in part (3) lies in `[0,1]`.",
+      "lean_theorem": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined",
+      "lean_statement_sha256": "5884b20fa4415ff4aa2e8f1384e6b5e51faa7060a1956546d703e67a6949683b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.responses_well_defined_nonvacuous",
+      "justification": "For all k : Kin and θ > 1 / k.c, responses_well_defined proves IsLUB (respSet k.fTQ 1 θ) (aResp k θ) and 0 < aResp k θ, and for all ρ > 0 and f with IsLaw f and slope0 f = ρ * k.c proves BddAbove (respSet f ρ θ) → IsLUB (respSet f ρ θ) (bResp f ρ θ) ∧ 0 < bResp f ρ θ and respGap k f ρ θ ∈ Icc 0 1, matching S3 in the informal claim ledger verbatim with no cited published theorem as a premise."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied only to (L : ℝ) for L : ℕ, which is always nonnegative, so Real.sqrt never receives a negative argument."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (absent from kernel footguns): the subtraction (N L : ℝ) - ρ * L is in ℝ, not ℕ."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (absent from kernel footguns): all subtractions in IsFull (k.kcat * C i t - flux ..., flux ... - k.kcat * C i t) are in ℝ, not ℕ."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+      "kind": "division_operator",
+      "justification": "In IsLam x l, the conjunct 1 < l ensures l ≠ 0 in 1 / l; in kernel_theorem and dose_uniform_reduction, IsLam is invoked under 1 < x so x > 0 and Real.sqrt x > 1."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+      "kind": "junk_value_api",
+      "justification": "In kernel_theorem and dose_uniform_reduction, 1 < x ensures Real.sqrt x > 1; moreover 1 < l implies 1 - 1 / l > 0, ruling out sSup's default 0, and gapSet_nonempty / gapSet_bddAbove prove the set is nonempty and bounded above."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw",
+      "kind": "junk_value_api",
+      "justification": "IsLaw f requires ContDiffOn ℝ 2 f (Ici 0), and UniqueDiffOn ℝ (Ici 0) holds, so derivWithin f (Ici 0) u is the genuine right/interior derivative for every u ≥ 0, never the default 0."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scan flags x (i - 1) t and x (n - 1) t; in dx the binder 1 ≤ i prevents underflow of i - 1, and in dn every theorem using IsRed (models_well_posed, errors_well_defined, and through IsPlan in dose_uniform_reduction and exact_reduction) requires 1 ≤ n."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.mk",
+      "kind": "nat_truncating_sub",
+      "justification": "Constructor of IsRed carrying the Nat subtractions i - 1 (guarded by 1 ≤ i in dx) and n - 1 (guarded by 1 ≤ n in all compared theorems and IsPlan); no underflow occurs on theorem domains."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.rec",
+      "kind": "nat_truncating_sub",
+      "justification": "Recursor of IsRed inheriting the Nat subtractions i - 1 (guarded by 1 ≤ i) and n - 1 (guarded by 1 ≤ n in all theorems using IsRed); no underflow occurs on theorem domains."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.KM",
+      "kind": "division_operator",
+      "justification": "Denominator k.kon is strictly positive by k.kon_pos : 0 < k.kon in structure Kin."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.c",
+      "kind": "division_operator",
+      "justification": "Denominator k.KM + k.E is strictly positive since k.koff ≥ 0, k.kcat > 0, k.kon > 0, and k.E > 0 in Kin."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+      "kind": "division_operator",
+      "justification": "Division is by the nonzero constant 2."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+      "kind": "junk_value_api",
+      "justification": "The radicand (k.E + k.KM + u)^2 - 4 * k.E * u equals (u + k.KM - k.E)^2 + 4 * k.E * k.KM > 0 for every u : ℝ and k : Kin (proved in Kin.disc_pos), so Real.sqrt never receives a negative input."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq",
+      "kind": "division_operator",
+      "justification": "Both denominators k.kon * (k.E + k.KM)^2 > 0 and 1 - 2 * k.kcat * k.E / (k.kon * (k.E + k.KM)^2) ∈ [1/2, 1) are strictly positive for every k : Kin (proved in constants: 1 < k.rsq ≤ 2)."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam",
+      "kind": "division_operator",
+      "justification": "In dose_uniform_reduction, 0 < ρ and 1 < k.rsq; when ρ < k.rsq, k.rsq / ρ > 1, and when ρ > k.rsq, ρ / k.rsq > 1 so lam (ρ / k.rsq) > 1 (non-zero denominator)."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+      "kind": "division_operator",
+      "justification": "Division 1 / q is explicitly guarded by if q = 0 then Phi z else ... so division by zero cannot occur."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+      "kind": "junk_value_api",
+      "justification": "Real.log is applied to Phi (-z) + Real.exp q * Phi z, which is strictly positive for all z, q : ℝ (proved in mix_pos since 0 < Phi z < 1 and Real.exp q > 0)."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.W",
+      "kind": "division_operator",
+      "justification": "In kernel_theorem (1 < x) and dose_uniform_reduction (x = ρ / k.rsq > 0), x > 0 and for y > 1, lam y > 1 by kernel_theorem, so every denominator (x, lam x, lam (1 / x)) is strictly positive."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp",
+      "kind": "junk_value_api",
+      "justification": "responses_well_defined proves for every θ > 1 / k.c that aResp k θ is the genuine IsLUB of respSet k.fTQ 1 θ and strictly positive, ruling out sSup's default 0."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp",
+      "kind": "junk_value_api",
+      "justification": "In respGap, responses_well_defined, and dose_uniform_reduction, bResp f ρ θ is always guarded by BddAbove (respSet f ρ θ), under which responses_well_defined proves it is a genuine positive IsLUB; when unbounded above, respGap takes its else-branch value 1 and bResp is unused."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants",
+      "kind": "division_operator",
+      "justification": "Denominator (k.KM + k.E)^2 is strictly positive for every k : Kin since k.KM > 0 and k.E > 0."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+      "kind": "division_operator",
+      "justification": "In kernel_theorem, 1 < x so Real.sqrt x > 1 > 0, preventing division by zero in z / Real.sqrt x."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+      "kind": "junk_value_api",
+      "justification": "In kernel_theorem, 1 < x ensures Real.sqrt x > 1, and {Phi z - Phi (z / Real.sqrt x) | z : ℝ} is nonempty and bounded above by 1, with 0 < delta x < 1 proved in kernel_theorem."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "kind": "division_operator",
+      "justification": "All divisions have strictly positive denominators under the theorem hypotheses: k.rsq > 1, Lam k ρ > 0 for ρ > 0, k.c > 0, aResp k θ > 0 for θ > 1 / k.c, and 1 - W (ρ / k.rsq) > 0 since W < 1."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "kind": "junk_value_api",
+      "justification": "The set {y | ∃ θ > 1 / k.c, y = respGap k f ρ θ} is nonempty (e.g. θ = 1 / k.c + 1) and bounded above by 1 (gapMax_isLUB, using responses_well_defined), so sSup is a genuine IsLUB."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (absent from kernel footguns): 1 - W (ρ / k.rsq) is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix",
+      "kind": "junk_value_api",
+      "justification": "errors_well_defined proves for every IsLaw f and IsPlan N that eFix k f N is the genuine IsLUB of the fixed-dose limsup set over S0 > 0, with values in [0, 1]."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+      "kind": "division_operator",
+      "justification": "In models_well_posed, errors_well_defined, worstErr, and eFix, err is always evaluated under 0 < S0, so division by S0 is never division by zero."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+      "kind": "junk_value_api",
+      "justification": "models_well_posed proves for 0 < S0, 1 ≤ L, 1 ≤ n, and IsLaw f that err k f L n S0 is the genuine IsLUB of {|S L t - x n t| / S0 | t ≥ 0} and lies in [0, 1]."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (absent from kernel footguns): |S L t - x n t| is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined",
+      "kind": "division_operator",
+      "justification": "The quotient |S L t - x n t| / S0 is inside the set quantified with 0 < S0, so the denominator is strictly positive."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (absent from kernel footguns): |S L t - x n t| is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux",
+      "kind": "nat_truncating_sub",
+      "justification": "The Nat subtraction i - 1 in S (i - 1) t is always invoked inside IsFull with i = 1 (in dS0), i + 1 (in dS), or 1 ≤ i ≤ L (in dC), so i ≥ 1 and no underflow occurs."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+      "kind": "division_operator",
+      "justification": "Hypothesis 1 < x gives x > 0 and Real.sqrt x > 1; hypothesis lam0 x ≤ l with 1 < lam0 x (from 0 < delta x < 1) gives l > 1 > 0, so all denominators are strictly positive."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt x is evaluated under hypothesis 1 < x, so x > 0 and Real.sqrt x never takes a negative input."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam",
+      "kind": "junk_value_api",
+      "justification": "Exists.choose is guarded by if h : ∃ l, IsLam x l; for every 1 < x, kernel_theorem proves ∃! l, IsLam x l and IsLam x (lam x), so the choice is uniquely determined on its domain."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam0",
+      "kind": "division_operator",
+      "justification": "In kernel_theorem, 1 < x implies 0 < delta x < 1, so denominator 1 - delta x is strictly positive."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed",
+      "kind": "division_operator",
+      "justification": "Hypothesis 0 < S0 guarantees the denominator S0 in |S L t - x n t| / S0 is strictly positive."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (absent from kernel footguns): |S L t - x n t| is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap",
+      "kind": "division_operator",
+      "justification": "In responses_well_defined and dose_uniform_reduction, 1 / k.c < θ implies 0 < aResp k θ ≤ max (aResp k θ) (bResp f ρ θ), so the denominator is strictly positive whenever the BddAbove branch is taken."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet",
+      "kind": "division_operator",
+      "justification": "Denominator ρ is 1 in aResp and strictly positive (0 < ρ) in responses_well_defined and dose_uniform_reduction, so w / ρ never divides by zero."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined",
+      "kind": "division_operator",
+      "justification": "Denominator k.c in 1 / k.c is strictly positive for every k : Kin."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0",
+      "kind": "junk_value_api",
+      "justification": "In constants, dose_uniform_reduction, and responses_well_defined, slope0 is applied to functions satisfying IsLaw (hence ContDiffOn ℝ 2 on Ici 0, which has UniqueDiffOn), so derivWithin yields the true right-hand derivative."
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr",
+      "kind": "junk_value_api",
+      "justification": "errors_well_defined proves for every IsLaw f and L, n ≥ 1 that worstErr k f L n is the genuine IsLUB over S0 > 0, solutions, and t ≥ 0, and lies in [0, 1]."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin",
+      "discipline": "math-bio",
+      "canonical_reference": "J. Eilertsen, S. Schnell, The quasi-steady-state approximations revisited, 2020, doi:10.1016/j.mbs.2020.108339, arXiv:1911.03445, Section 2.5; stated in the Setting (Full model) section of this work",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure bundling four real kinetic parameters kon, kcat, E, and koff together with proofs 0 < kon, 0 < kcat, 0 < E, and 0 ≤ koff (allowing the boundary case koff = 0)."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.KM",
+      "discipline": "math-bio",
+      "canonical_reference": "G. E. Briggs and J. B. S. Haldane, A Note on the Kinetics of Enzyme Action, Biochem. J. 19(2), 338-339 (1925); stated in the Setting (Full model) section of this work",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines (k.koff + k.kcat) / k.kon on k : Kin using Lean real division; the denominator k.kon is positive by k.kon_pos."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.c",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Constants)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines k.kcat * k.E / (k.KM + k.E) on k : Kin using Lean real division, with no additional hypotheses beyond the fields of Kin."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Constants)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines 1 / (1 - 2 * k.kcat * k.E / (k.kon * (k.E + k.KM) ^ 2)) on k : Kin using Lean real division; the definition itself does not assert bounds on the denominator or value, while constants proves 1 < k.rsq ∧ k.rsq ≤ 2."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+      "discipline": "math-bio",
+      "canonical_reference": "J. Eilertsen, S. Schnell, The quasi-steady-state approximations revisited, 2020, doi:10.1016/j.mbs.2020.108339, arXiv:1911.03445, Section 2.5, Eqs. (28)-(30); stated in the Setting (Constants) section of this work",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines k.kcat / 2 * (k.E + k.KM + u - Real.sqrt ((k.E + k.KM + u) ^ 2 - 4 * k.E * u)) for k : Kin and an arbitrary u : ℝ using Lean real division and Real.sqrt (which returns 0 on negative arguments); the definition assumes nothing about u, while constants proves IsLaw k.fTQ and strict concavity on Ici 0."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Reduced model)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on f : ℝ → ℝ asserting ContDiffOn ℝ 2 f (Ici 0), f 0 = 0, and 0 < derivWithin f (Ici 0) u for all 0 ≤ u; it imposes no condition on f u for u < 0."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0",
+      "discipline": "math-bio",
+      "canonical_reference": "W. Rudin, Principles of Mathematical Analysis, 3rd ed., McGraw-Hill (1976), Chapter 5; stated in the Setting (Constants) and Theorem sections of this work",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines derivWithin f (Ici 0) 0 for an arbitrary f : ℝ → ℝ, assuming nothing about f so it returns Lean's default 0 if f is not differentiable within Ici 0 at 0; constants, dose_uniform_reduction, and responses_well_defined assume IsLaw f."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.curv0",
+      "discipline": "math-bio",
+      "canonical_reference": "W. Rudin, Principles of Mathematical Analysis, 3rd ed., McGraw-Hill (1976), Chapter 5; stated in the Setting (Constants) and Theorem sections of this work",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines iteratedDerivWithin 2 f (Ici 0) 0 for an arbitrary f : ℝ → ℝ, assuming nothing about f; because iteratedDerivWithin applies Lean's totalized within-set derivative on Ici 0 twice, it returns a real number for every f (and may be nonzero even when f has no classical derivative at 0), while constants and dose_uniform_reduction assume IsLaw f."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux",
+      "discipline": "math-bio",
+      "canonical_reference": "J. Eilertsen, S. Schnell, The quasi-steady-state approximations revisited, 2020, doi:10.1016/j.mbs.2020.108339, arXiv:1911.03445, Section 2.5; stated in the Setting (Full model) section of this work",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines k.kon * S (i - 1) t * (k.E - C i t) - k.koff * C i t for k : Kin, S C : ℕ → ℝ → ℝ, i : ℕ, and t : ℝ; it assumes nothing about i or t, so at i = 0 Lean's truncated natural subtraction yields 0 - 1 = 0 and evaluates S 0 t, while IsFull evaluates flux at positive step indices."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Full model)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure asserting S 0 0 = S0, S i 0 = 0 and C i 0 = 0 for 1 ≤ i ≤ L, and for all 0 ≤ t the HasDerivWithinAt ODE equations on Ici 0 for S 0 (with derivative -(flux k S C 1 t)), S i for 1 ≤ i < L (k.kcat * C i t - flux k S C (i + 1) t), S L (k.kcat * C L t), and C i for 1 ≤ i ≤ L (flux k S C i t - k.kcat * C i t); the structure itself assumes nothing about L, S0, sign or bounds of S and C, or values at t < 0 (at L = 0, dS0 involves C 1 t via flux k S C 1 t and dSL involves C 0 t), while models_well_posed and errors_well_defined assume 1 ≤ L and 0 < S0."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Reduced model)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure asserting x 0 0 = S0, x i 0 = 0 for 1 ≤ i ≤ n, 0 ≤ x i t for i ≤ n and 0 ≤ t, and the HasDerivWithinAt ODE equations on Ici 0 for x 0, x i (1 ≤ i < n), and x n; it assumes nothing about f, n, or S0 (using truncated natural subtraction n - 1, which equals 0 when n = 0) and leaves indices > n and t < 0 unconstrained, while models_well_posed and errors_well_defined assume IsLaw f, 1 ≤ n, and 0 < S0."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Errors)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines sSup {y | ∃ (S C x : ℕ → ℝ → ℝ) (t : ℝ), IsFull k L S0 S C ∧ IsRed f n S0 x ∧ 0 ≤ t ∧ y = |S L t - x n t| / S0} for k : Kin and arbitrary f, L, n, S0; it assumes nothing about f, L, n, or S0, so Lean real division gives 0 at S0 = 0 and real sSup defaults to 0 if the set is empty or unbounded above, while models_well_posed assumes 0 < S0, 1 ≤ L, 1 ≤ n, and IsLaw f."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Errors)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines sSup {y | ∃ S0 : ℝ, 0 < S0 ∧ y = err k f L n S0} for k : Kin and arbitrary f, L, n; it assumes nothing about f, L, or n and uses real sSup (which returns 0 if unbounded above), while errors_well_defined assumes IsLaw f, 1 ≤ L, and 1 ≤ n."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Errors)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines sSup {y | ∃ S0 : ℝ, 0 < S0 ∧ y = limsup (fun L : ℕ => err k f L (N L) S0) atTop} for k : Kin and arbitrary f, N; it assumes nothing about f or N and uses real Filter.limsup (which returns 0 if the sequence is not eventually bounded above or tends to -∞) and real sSup (which returns 0 if the set is empty or not bounded above), while errors_well_defined and dose_uniform_reduction assume IsLaw f and IsPlan N."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Errors)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines limsup (fun L : ℕ => worstErr k f L (N L)) atTop for k : Kin and arbitrary f, N; it assumes nothing about f or N and uses real Filter.limsup (which returns 0 if the sequence is not eventually bounded above or tends to -∞), while errors_well_defined and dose_uniform_reduction assume IsLaw f and IsPlan N."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsPlan",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Reduced model)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on N : ℕ → ℕ asserting ∀ L, 1 ≤ L → 1 ≤ N L; it places no constraint on N 0."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Summary and Theorem)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on arbitrary N : ℕ → ℕ and ρ : ℝ asserting (fun L : ℕ => (N L : ℝ) - ρ * L) =o[atTop] fun L : ℕ => Real.sqrt L; the definition assumes nothing about N or ρ, while dose_uniform_reduction assumes IsPlan N (and 0 < ρ in parts (2)-(3))."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi",
+      "discipline": "math-bio",
+      "canonical_reference": "M. Abramowitz and I. A. Stegun, Handbook of Mathematical Functions, NBS Applied Mathematics Series 55 (1964), Section 26.2.2; stated in the Setting (Mismatch function) section of this work",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines ProbabilityTheory.cdf (ProbabilityTheory.gaussianReal 0 1) z for z : ℝ, the cumulative distribution function of the normal law with mean 0 and variance 1."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Mismatch function)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines if q = 0 then Phi z else 1 / q * Real.log (Phi (-z) + Real.exp q * Phi z) for arbitrary z q : ℝ; the q = 0 branch returns Phi z, and the q ≠ 0 branch uses Lean real division and Real.log (which returns 0 at 0 and log |y| for y < 0 if its argument were nonpositive)."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Mismatch function)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on arbitrary x l : ℝ asserting 1 < l and sSup {d | ∃ R z : ℝ, 0 < R ∧ d = P z R - P (z / Real.sqrt x) (l * R / x)} = 1 - 1 / l; it assumes nothing about x, so Lean real division (a / 0 = 0), Real.sqrt (0 on nonpositive inputs), and real sSup (0 on sets that are empty or not bounded above) apply for general x, while kernel_theorem and dose_uniform_reduction assume 1 < x."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Mismatch function)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines if h : ∃ l, IsLam x l then h.choose else 1 for an arbitrary x : ℝ; it assumes nothing about x and returns 1 when no l satisfies IsLam x l, while kernel_theorem and dose_uniform_reduction assume 1 < x and prove uniqueness of the solution."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.W",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Mismatch function)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines if x = 1 then 0 else if 1 < x then 1 - 1 / lam x else 1 - 1 / lam (1 / x) for an arbitrary x : ℝ; the definition assumes nothing about x, so Lean real division (1 / 0 = 0 at x = 0) applies for general x, while kernel_theorem assumes 1 < x and dose_uniform_reduction evaluates W at a positive ratio."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Theorem)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines sSup {d | ∃ z : ℝ, d = Phi z - Phi (z / Real.sqrt x)} for an arbitrary x : ℝ; the definition assumes nothing about x, so for x ≤ 0 Real.sqrt x = 0 and Lean real division gives z / 0 = 0, and real sSup returns 0 on sets that are empty or not bounded above, while kernel_theorem assumes 1 < x."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam0",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Theorem)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines 1 / (1 - delta x) for an arbitrary x : ℝ using Lean real division (so 1 / 0 = 0 if delta x = 1); the definition assumes nothing about x, while kernel_theorem assumes 1 < x and proves 0 < delta x ∧ delta x < 1."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Mismatch function)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines if ρ = k.rsq then 1 else if ρ < k.rsq then lam (k.rsq / ρ) else 1 / lam (ρ / k.rsq) for k : Kin and an arbitrary ρ : ℝ; the definition assumes nothing about ρ, so Lean real division (a / 0 = 0) applies at ρ = 0 and for ρ < 0, while dose_uniform_reduction assumes 0 < ρ."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Large-dose response)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines {y | ∃ w : ℝ, 0 ≤ w ∧ y = θ * f (w / ρ) - w} for arbitrary f : ℝ → ℝ and ρ θ : ℝ; the definition assumes nothing about f, ρ, or θ, so Lean real division yields w / 0 = 0 when ρ = 0, while responses_well_defined and dose_uniform_reduction assume 0 < ρ, a lower bound on θ, and IsLaw f."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Large-dose response)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines sSup (respSet k.fTQ 1 θ) for k : Kin and an arbitrary θ : ℝ; the definition assumes nothing about θ and uses real sSup (which defaults to 0 if unbounded above), while responses_well_defined assumes 1 / k.c < θ."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Setting: Large-dose response)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines sSup (respSet f ρ θ) for arbitrary f : ℝ → ℝ and ρ θ : ℝ; the definition assumes nothing about f, ρ, or θ and uses real sSup (which returns 0 when respSet f ρ θ is not bounded above). Under 1 / k.c < θ, 0 < ρ, IsLaw f and slope0 f = ρ * k.c, responses_well_defined uses BddAbove (respSet f ρ θ) only as the premise of the implication in its conclusion that gives IsLUB (respSet f ρ θ) (bResp f ρ θ) ∧ 0 < bResp f ρ θ. The theorem requires no boundedness assumption overall. In part 3 of dose_uniform_reduction, BddAbove (respSet f ρ θ) is a conjunct of the optimality condition for each θ with 1 / k.c < θ."
+    },
+    {
+      "decl": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (Theorem: Exact uniform error of concave laws)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines if BddAbove (respSet f ρ θ) then 1 - min (aResp k θ) (bResp f ρ θ) / max (aResp k θ) (bResp f ρ θ) else 1 for k : Kin and arbitrary f, ρ, θ; the definition assumes nothing about f, ρ, or θ, so Lean real division returns 0 if max (aResp k θ) (bResp f ρ θ) = 0, while responses_well_defined assumes 1 / k.c < θ, 0 < ρ, IsLaw f, and slope0 f = ρ * k.c."
+    }
+  ]
+}

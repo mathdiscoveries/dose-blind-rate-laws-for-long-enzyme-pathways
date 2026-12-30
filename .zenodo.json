@@ -1,0 +1,178 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Dose-blind rate laws for long enzyme pathways",
+  "description": "A pathway of L identical irreversible Michaelis-Menten enzymes with initial dose S0>0 is compared with a chain of N_L one-variable stages. All stages have the same rate law f, fixed for all doses and all L. It is C^2 on [0,infinity) with f(0)=0 and positive derivative. The error at a dose is the supremum over t>=0 of |S_L(t)-x_{N_L}(t)|/S0, where S_L and x_{N_L} are the final products. Lean proves for all kinetic constants: the worst error over all doses tends to 0 as L grows if and only if N_L=r^2 L+o(sqrt(L)) and f(u)=f_tQ(r^2 u) for u>=0, where f_tQ is the total quasi-steady-state law and 1<r^2<=2 is an explicit constant. For rho>0 and N_L=rho L+o(sqrt(L)), the minimum over f of the upper limit of the worst error over all doses is W(rho/r^2), which is also the minimum error at fixed doses. For concave laws with f'(0)=rho f_tQ'(0) that upper limit is given by a formula. W is defined by an equation for the normal distribution function. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "Michaelis-Menten kinetics",
+    "enzymatic pathway",
+    "model reduction",
+    "total quasi-steady state",
+    "minimax error",
+    "q-bio.MN",
+    "math.CA",
+    "math.PR",
+    "MSC 2020: 92C45",
+    "MSC 2020: 34D05",
+    "MSC 2020: 60F05"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25793140",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/dose-blind-rate-laws-for-long-enzyme-pathways",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mathdiscoveries/dose-blind-rate-law-minimax-accuracy-enzymatic-c-synthesis",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mathdiscoveries/dose-blind-rate-law-minimax-a-split-82ca2b2dbe7c-synthesis",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1371/journal.pcbi.1007982",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jtbi.2024.111770",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1021/acs.jpcb.5b03752",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://zbmath.org/0635.60086",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/bf02458281",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/s0092-8240(03)00059-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1911.03445",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/s0022-5193(85)80226-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2604.15716",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.16014",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1101.1104",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/j.ab.2009.06.040",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/bf01212425",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/bf01225511",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01229452",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1306.4831",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.2307/2007396",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1098/rsta.1995.0025",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0169-7722(93)90009-h",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0950-4214(90)80027-i",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/s0021-9673(01)91603-6",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1021/j100795a019",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.osti.gov/servlets/purl/6113800",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1021/ja01244a011",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://ir.cwi.nl/pub/7914/7914D.pdf",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof. The two related Lean packages by the same author, on fixed doses and on stage-dependent rate laws, are not yet public."
+}

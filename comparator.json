@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+    "DoseUniformReductionLongEnzymaticPathwaysExactLaw.exact_reduction",
+    "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+    "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants",
+    "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed",
+    "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined",
+    "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

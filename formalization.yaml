@@ -1,0 +1,357 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Dose-blind rate laws for long enzyme pathways"
+  description: "A pathway of L identical irreversible Michaelis-Menten enzymes with initial dose S0>0 is compared with a chain of N_L one-variable stages. All stages have the same rate law f, fixed for all doses and all L. It is C^2 on [0,infinity) with f(0)=0 and positive derivative. The error at a dose is the supremum over t>=0 of |S_L(t)-x_{N_L}(t)|/S0, where S_L and x_{N_L} are the final products. Lean proves for all kinetic constants: the worst error over all doses tends to 0 as L grows if and only if N_L=r^2 L+o(sqrt(L)) and f(u)=f_tQ(r^2 u) for u>=0, where f_tQ is the total quasi-steady-state law and 1<r^2<=2 is an explicit constant. For rho>0 and N_L=rho L+o(sqrt(L)), the minimum over f of the upper limit of the worst error over all doses is W(rho/r^2), which is also the minimum error at fixed doses. For concave laws with f'(0)=rho f_tQ'(0) that upper limit is given by a formula. W is defined by an equation for the normal distribution function. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/dose-blind-rate-laws-for-long-enzyme-pathways"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["q-bio.MN", "math.CA", "math.PR"]
+  msc2020: ["92C45", "34D05", "60F05"]
+
+sources:
+  - title: "Dose-blind rate laws for long enzyme pathways"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25793140"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25793140"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/dose-blind-rate-laws-for-long-enzyme-pathways."
+  - title: "How many reduced stages per enzyme? Exact accuracy of dose-independent models of long enzymatic pathways"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://github.com/mathdiscoveries/dose-blind-rate-law-minimax-accuracy-enzymatic-c-synthesis"
+    type: other
+    location: "Lean 4 package DoseBlindRateLawMinimaxAccuracy"
+    relationship: adapts
+    author_endorsement: participated
+    note: "Our proofs of the limits at one dose, FullChain.unifLim, RedChain.unifLim and limit_law, of the kernel bounds undershoot_le, isLam_lam and delta_lt_W, of the least fixed-dose error, W_lt_errSup and errSup_best, and of exactness at one dose, density_of_tendsto_zero, are adapted from that package. The proofs of dose_uniform_reduction and kernel_theorem use these arguments. The kernel bounds serve both proofs, the other arguments only dose_uniform_reduction. That proof does not use the statement limit_law itself, but its two parts, err_tendsto_one and err_tendsto_dev, on which limit_law rests. The present package does not import it. That package is not yet public."
+  - title: "Two sharp stage-count thresholds for dose-blind reduction of long enzymatic pathways"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://github.com/mathdiscoveries/dose-blind-rate-law-minimax-a-split-82ca2b2dbe7c-synthesis"
+    type: other
+    location: "Lean 4 package TwoSharpStageCountThresholdsDoseBlind"
+    relationship: adapts
+    author_endorsement: participated
+    note: "Our proofs of the comparison with test functions, FullChain.le_of_super and FullChain.ge_of_sub, of the monotonicity in the dose, NormChain.anti, of the limit for all bounded doses, prodS_uniform, and of the approximation at large doses, exists_lower and exists_large, are adapted from that package. There the last two are for the total quasi-steady-state law, and here for every concave bounded law with negative second derivative at 0. They enter dose_uniform_reduction. The present package does not import it. That package is not yet public."
+  - title: "It's about time: Analysing simplifying assumptions for modelling multi-step pathways in systems biology"
+    authors:
+      - "Niklas Korsbo"
+      - "Henrik Jönsson"
+    id: "https://doi.org/10.1371/journal.pcbi.1007982"
+    type: paper
+    location: "PLoS Comput. Biol. 16 (2020), e1007982 (equations (13) and (15))"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Under the assumption that delay and duration match, equation (13) gives the effective length of a simplified linear pathway as the squared mean delay divided by its variance. The stage count r^2 L in dose_uniform_reduction and exact_reduction extends this count to Michaelis-Menten pathways at all doses."
+  - title: "The least variable phase type distribution is Erlang"
+    authors:
+      - "David Aldous"
+      - "Larry Shepp"
+    id: "https://zbmath.org/0635.60086"
+    type: paper
+    location: "Stoch. Models 3 (1987), 467-473 (review in zbMATH)"
+    relationship: background
+    author_endorsement: n/a
+    note: "For a time-homogeneous Markov chain in continuous time that starts at one of n transient states and ends in one absorbing state, the absorption time has a ratio of variance to squared mean of at least 1/n. Known here from its zbMATH review only."
+  - title: "Parallel versus off-pathway Michaelis-Menten mechanism for single-enzyme kinetics of a fluctuating enzyme"
+    authors:
+      - "Ashutosh Kumar"
+      - "Hiranmay Maity"
+      - "Arti Dua"
+    id: "https://doi.org/10.1021/acs.jpcb.5b03752"
+    type: paper
+    location: "J. Phys. Chem. B 119 (2015), 8490-8500 (introduction)"
+    relationship: background
+    author_endorsement: n/a
+    note: "States the least value 1/n of the ratio of variance to squared mean for n sequential steps, citing Aldous and Shepp. Read as arXiv:1501.06144."
+  - title: "The unreasonable effectiveness of the total quasi-steady state approximation, and its limitations"
+    authors:
+      - "Justin Eilertsen"
+      - "Santiago Schnell"
+      - "Sebastian Walcher"
+    id: "https://doi.org/10.1016/j.jtbi.2024.111770"
+    type: paper
+    location: "J. Theor. Biol. 583 (2024), 111770 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "For one Michaelis-Menten reaction the total quasi-steady-state approximation cannot be assumed valid, even roughly, for all parameters when the initial substrate concentration is high. Known here from its abstract only."
+  - title: "Extending the quasi-steady state approximation by changing variables"
+    authors:
+      - "J. A. M. Borghans"
+      - "R. J. de Boer"
+      - "L. A. Segel"
+    id: "https://doi.org/10.1007/bf02458281"
+    type: paper
+    location: "Bull. Math. Biol. 58 (1996), 43-63 (equations (13a) and (15))"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Equations (13a) and (15) give the total quasi-steady-state law, with the total substrate as variable. Its rate law is Kin.fTQ. The authors name earlier users of equation (15). constants states properties of this law, and the exact law f_tQ(r^2 u) of exact_reduction and dose_uniform_reduction and the law f_tQ(Lambda rho u)/Lambda attaining the minimum in dose_uniform_reduction are rescaled forms of it. The rescaling, the stage count and the proof of accuracy at all doses are not from there, and no statement on the validity of the approximation is used."
+  - title: "Michaelis-Menten kinetics at high enzyme concentrations"
+    authors:
+      - "A. R. Tzafriri"
+    id: "https://doi.org/10.1016/S0092-8240(03)00059-4"
+    type: paper
+    location: "Bull. Math. Biol. 65 (2003), 1111-1129 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "When the total quasi-steady-state approximation is valid. Known here from its abstract only."
+  - title: "The quasi-steady-state approximations revisited: Timescales, small parameters, singularities, and normal forms in enzyme kinetics"
+    authors:
+      - "Justin Eilertsen"
+      - "Santiago Schnell"
+    id: "https://arxiv.org/abs/1911.03445"
+    type: paper
+    location: "Section 2.5 and Section 6"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Section 2.5 derives the total quasi-steady-state law for a single enzyme reaction (Kin.fTQ). The theorem constants proves properties of this law. The theorems exact_reduction and dose_uniform_reduction use rescaled forms of it. The proof uses no error bound from this paper. Also doi:10.1016/j.mbs.2020.108339."
+  - title: "Mathematical modelling of dynamics and control in metabolic networks. III. Linear reaction sequences"
+    authors:
+      - "Bernhard Ørn Palsson"
+      - "Hakon Palsson"
+      - "Edwin N. Lightfoot Jr."
+    id: "https://doi.org/10.1016/s0022-5193(85)80226-5"
+    type: paper
+    location: "J. Theor. Biol. 113 (1985), 231-259 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Temporal moments of the linearized equations as a basis for model reduction. Known here from its abstract only."
+  - title: "Mathematical modeling of biochemical signal propagation in many-stage enzymatic pathways"
+    authors:
+      - "Chathranee Jayathilaka"
+      - "Mark B. Flegg"
+    id: "https://arxiv.org/abs/2604.15716"
+    type: paper
+    location: "Full text"
+    relationship: background
+    author_endorsement: n/a
+    note: "Travelling waves in many-stage enzymatic pathways, with a heuristic change of the space variable. No theorem on the number of stages."
+  - title: "Multi-state nodes and the node reduction approximation"
+    authors:
+      - "Chathranee Jayathilaka"
+      - "Mark B. Flegg"
+    id: "https://arxiv.org/abs/2612.16014"
+    type: paper
+    location: "Abstract, introduction and limitations"
+    relationship: background
+    author_endorsement: n/a
+    note: "When a node with many states can be replaced by a node with two forms. The number of nodes is not reduced."
+  - title: "Reduced models of networks of coupled enzymatic reactions"
+    authors:
+      - "Ajit Kumar"
+      - "Krešimir Josić"
+    id: "https://arxiv.org/abs/1101.1104"
+    type: paper
+    location: "Theorem 6"
+    relationship: background
+    author_endorsement: n/a
+    note: "Reduction of enzyme networks when a parameter is small, after a fast transient. Also doi:10.1016/j.jtbi.2011.02.025."
+  - title: "Application of the Van Slyke-Cullen irreversible mechanism in the analysis of enzymatic progress curves"
+    authors:
+      - "P. Kuzmic"
+    id: "https://doi.org/10.1016/j.ab.2009.06.040"
+    type: paper
+    location: "Anal. Biochem. 394 (2009), 287-289 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "A simplified mechanism for the progress curve of one enzyme reaction. Known here from its abstract only."
+  - title: "Convergence to diffusion waves of solutions for viscous conservation laws"
+    authors:
+      - "I-Liang Chern"
+      - "Tai-Ping Liu"
+    id: "https://doi.org/10.1007/bf01212425"
+    type: paper
+    location: "Comm. Math. Phys. 110 (1987), 503-517 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Solutions tend to diffusion waves built from the heat equation and the Burgers equation. The authors corrected the rate of convergence in an erratum, the next entry. Known here from its abstract only."
+  - title: "Erratum: Convergence of diffusion waves of solutions for viscous conservation laws"
+    authors:
+      - "I-Liang Chern"
+      - "Tai-Ping Liu"
+    id: "https://doi.org/10.1007/bf01225511"
+    type: paper
+    location: "Comm. Math. Phys. 120 (1989), 525-527 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "The rate of convergence in the article of 1987 should be lower, because a nonlinear interaction term was omitted there. Known here from its abstract only."
+  - title: "Rarefactions and large time behavior for parabolic equations and monotone schemes"
+    authors:
+      - "Eduard Harabetian"
+    id: "https://doi.org/10.1007/BF01229452"
+    type: paper
+    location: "Comm. Math. Phys. 114 (1988), 527-536 (review in zbMATH)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Large-time limits of parabolic equations and monotone difference schemes. Known here from its review only."
+  - title: "Large-time asymptotics, vanishing viscosity and numerics for 1-D scalar conservation laws"
+    authors:
+      - "Liviu I. Ignat"
+      - "Alejandro Pozo"
+      - "Enrique Zuazua"
+    id: "https://arxiv.org/abs/1306.4831"
+    type: paper
+    location: "Theorem 1.1"
+    relationship: background
+    author_endorsement: n/a
+    note: "The large-time behaviour of a numerical scheme depends on its numerical viscosity. Also doi:10.1090/S0025-5718-2014-02915-3."
+  - title: "Two approximations of solutions of Hamilton-Jacobi equations"
+    authors:
+      - "Michael G. Crandall"
+      - "Pierre-Louis Lions"
+    id: "https://doi.org/10.2307/2007396"
+    type: paper
+    location: "Math. Comp. 43 (1984), 1-19 (review in zbMATH)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Explicit error estimates for difference approximations. Known here from its review only. Also doi:10.1090/S0025-5718-1984-0744921-8."
+  - title: "Dispersion of chemical solutes in chromatographs and reactors"
+    authors:
+      - "Vemuri Balakotaiah"
+      - "Hsueh-Chia Chang"
+    id: "https://doi.org/10.1098/rsta.1995.0025"
+    type: paper
+    location: "Philos. Trans. Roy. Soc. London Ser. A 351 (1995), 39-75 (summary in zbMATH)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Dispersion of a chemically active solute, by centre and invariant manifold theories. Known here from its summary only."
+  - title: "Mixing cell models for nonlinear equilibrium single species adsorption and transport"
+    authors:
+      - "K. Bajracharya"
+      - "D. A. Barry"
+    id: "https://doi.org/10.1016/0169-7722(93)90009-h"
+    type: paper
+    location: "J. Contam. Hydrol. 12 (1993), 227-243 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Mixing cell models for transport with a nonlinear adsorption isotherm. Known here from its abstract only."
+  - title: "Non-linear isothermal packed bed adsorbers: Comparison of Peclet and cell numbers"
+    authors:
+      - "M. M. Hassan"
+      - "A. I. Fatehi"
+      - "K. F. Loughlin"
+    id: "https://doi.org/10.1016/0950-4214(90)80027-i"
+    type: paper
+    location: "Gas Separation and Purification 4 (1990), 50-57 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "A numerical match of the number of cells to the Peclet number. Known here from its abstract only."
+  - title: "Solutions of the equilibrium and semi-equilibrium models of chromatography"
+    authors:
+      - "Sadroddin Golshan-Shirazi"
+      - "Georges Guiochon"
+    id: "https://doi.org/10.1016/s0021-9673(01)91603-6"
+    type: paper
+    location: "J. Chromatogr. A 506 (1990), 495-545 (abstract)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Approximate solutions for a parabolic isotherm, among them the Houghton equation. Known here from its abstract only."
+  - title: "Band shapes in non-linear chromatography with axial dispersion"
+    authors:
+      - "Gerald Houghton"
+    id: "https://doi.org/10.1021/j100795a019"
+    type: paper
+    location: "J. Phys. Chem. 67 (1963), 84-88 (not opened)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Band shapes in nonlinear chromatography with axial dispersion. Known here from later accounts only, the report of Carnahan and Remer and the abstract of Golshan-Shirazi and Guiochon."
+  - title: "Non-equilibrium and equilibrium sorption with a linear-sorption isotherm during mass transport through an infinite, porous medium: some analytical solutions"
+    authors:
+      - "C. L. Carnahan"
+      - "J. S. Remer"
+    id: "https://www.osti.gov/servlets/purl/6113800"
+    type: paper
+    location: "Page 4"
+    relationship: background
+    author_endorsement: n/a
+    note: "An account of analytical solutions of transport equations with sorption."
+  - title: "The theory of chromatography"
+    authors:
+      - "Don DeVault"
+    id: "https://doi.org/10.1021/ja01244a011"
+    type: paper
+    location: "Journal of the American Chemical Society 65 (1943), 532-540 (not opened)"
+    relationship: background
+    author_endorsement: n/a
+    note: "The column balance for a single solute as a first-order equation. Known here from a later account only, the report of Forch."
+  - title: "Het Cauchy-probleem voor hyperbolische systemen quasi-lineaire partiële differentiaalvergelijkingen van de eerste orde in twee onafhankelijke variabelen"
+    authors:
+      - "G. J. R. Forch"
+    id: "https://ir.cwi.nl/pub/7914/7914D.pdf"
+    type: paper
+    location: "Appendix on chromatography, pages 34 and 35"
+    relationship: background
+    author_endorsement: n/a
+    note: "An account of the first-order equations of chromatography without diffusion."
+
+verification:
+  status: "verified"
+  compared_theorems: 7
+  exact_claims: 9
+  total_claims: 9
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - title: "How many reduced stages per enzyme? Exact accuracy of dose-independent models of long enzymatic pathways"
+    id: "unpublished-companion:exact-stage-count-for-reduced-enzyme-pathways"
+    relationship: other
+    note: "Lean 4 package DoseBlindRateLawMinimaxAccuracy by the same author. It treats the same models with L -> infinity at each fixed dose, and the function W. Many lemmas of the present package are taken over from it word for word, up to line breaks. The present package does not import it. It is not yet public."
+  - title: "Two sharp stage-count thresholds for dose-blind reduction of long enzymatic pathways"
+    id: "unpublished-companion:two-sharp-stage-count-thresholds-dose-blind"
+    relationship: other
+    note: "Lean 4 package TwoSharpStageCountThresholdsDoseBlind by the same author. It treats chains whose stages may have different laws, chosen anew for each L. The proof files of the present package on comparison and on large and bounded doses are adapted from it, and many lemmas are taken over word for word, up to line breaks. The present package does not import it. It is not yet public."
+
+status:
+  scope: "All 7 compared theorems. dose_uniform_reduction, exact_reduction, kernel_theorem and constants cover the claims of the finding in sources/target.md. The other three, models_well_posed, errors_well_defined and responses_well_defined, are supporting theorems on the two models, the errors and the large-dose responses. No theorem assumes a cited result."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of every public theorem of the library."
+      prompting_notes: "The same model wrote the original Lean statements and proofs. A later revision by another system changed the wording of the target and the scope of C1 in the claim list. The statement audit is recorded in fidelity.json."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Lean functions are defined on all real numbers. A law is C^2 on the set [0,infinity) with one-sided derivatives at 0, and its values at negative arguments play no role. The solutions of the reduced chain are required to be nonnegative, because the laws are given on [0,infinity) only. The error at a dose is defined as a supremum over all solutions of the two models and all t >= 0. The theorem models_well_posed proves for L, n >= 1, S0 > 0 and laws in F that each model has exactly one solution. A stage plan is a sequence with N_L >= 1 for L >= 1, and its value at L = 0 plays no role. An infinite large-dose response b_f(theta) is written as the statement that the set of the numbers theta f(w/rho) - w is not bounded above."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "DoseUniformReductionLongEnzymaticPathwaysExactLaw"
+  theorems:
+    - name: "dose_uniform_reduction"
+      informal: "For every x > 1 the equation for lambda_x has exactly one solution in (1,infinity). For all kinetic constants: (1) For f in F and any stage plan N, the supremum over S0 > 0 of E_L(f,N_L;S0) tends to 0 as L -> infinity if and only if N_L = r^2 L + o(sqrt(L)) and f(u) = f_tQ(r^2 u) for all u >= 0. (2) For rho > 0 and any stage plan with N_L = rho L + o(sqrt(L)), W(rho/r^2) is the least value of U(f,N) over f in F and also the least value of e(f,N) over f in F. The law f(u) = f_tQ(Lambda rho u)/Lambda is in F, and its U is W(rho/r^2). (3) For such rho and N and f in F concave on [0,infinity) with f'(0) = rho c, U(f,N) is the maximum of e(f,N) and of the supremum over theta > 1/c of 1 - min(a,b_f)/max(a,b_f) at theta, read as 1 if b_f(theta) is infinite. For such f, U(f,N) = W(rho/r^2) if and only if f''(0) = Lambda rho^2 f_tQ''(0) and, for all theta > 1/c, b_f(theta) is finite and 1 - W(rho/r^2) <= b_f(theta)/a(theta) <= 1/(1 - W(rho/r^2)). Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. The full mass-action model has L >= 1 identical enzymes, dose S0 > 0 and final product S_L. The reduced chain has n >= 1 one-variable stages, all with the law f in F, the same dose, and final product x_n. The error E_L(f,n;S0) is the supremum of |S_L(t) - x_n(t)|/S0 over t >= 0. A stage plan N gives N_L >= 1 for each L >= 1. e(f,N) is the supremum over S0 > 0 of the upper limit of E_L(f,N_L;S0) as L -> infinity, and U(f,N) is the upper limit as L -> infinity of the supremum over S0 > 0 of E_L(f,N_L;S0). Phi is the standard normal distribution function, P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for q != 0 and P(z,0) = Phi(z). For x > 1, lambda_x is the solution l in (1,infinity) of: the supremum of P(z,R) - P(z/sqrt(x), l R/x) over R > 0 and real z equals 1 - 1/l. W(x) = 1 - 1/lambda_x for x > 1, W(1) = 0, W(x) = W(1/x) for 0 < x < 1. Lambda = lambda_{r^2/rho} if rho < r^2, 1 if rho = r^2, and 1/lambda_{rho/r^2} if rho > r^2. For theta > 1/c, a(theta) is the supremum of theta f_tQ(w) - w over w >= 0, and b_f(theta) is the supremum of theta f(w/rho) - w over w >= 0, possibly infinite."
+    - name: "exact_reduction"
+      informal: "For all kinetic constants the law f(u) = f_tQ(r^2 u) is in F, the numbers N_L = ceil(r^2 L) form a stage plan with N_L = r^2 L + o(sqrt(L)), and the supremum over S0 > 0 of E_L(f,N_L;S0) tends to 0 as L -> infinity. Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. The full mass-action model has L >= 1 identical enzymes, dose S0 > 0 and final product S_L. The reduced chain has n >= 1 one-variable stages, all with the law f in F, the same dose, and final product x_n. The error E_L(f,n;S0) is the supremum of |S_L(t) - x_n(t)|/S0 over t >= 0. A stage plan N gives N_L >= 1 for each L >= 1."
+    - name: "kernel_theorem"
+      informal: "Let x > 1. Then 0 < D_0(x) < 1. The equation for lambda_x has exactly one solution in (1,infinity). It satisfies lambda_x > lambda_0(x), and W(x) > D_0(x). For every l >= lambda_0(x) the supremum of P(z/sqrt(x), l R/x) - P(z,R) over R > 0 and real z is 1 - 1/l. Setting: Phi is the standard normal distribution function, P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for q != 0 and P(z,0) = Phi(z). For x > 1, lambda_x is the solution l in (1,infinity) of: the supremum of P(z,R) - P(z/sqrt(x), l R/x) over R > 0 and real z equals 1 - 1/l. W(x) = 1 - 1/lambda_x for x > 1, W(1) = 0, W(x) = W(1/x) for 0 < x < 1. D_0(x) is the supremum of Phi(z) - Phi(z/sqrt(x)) over real z, and lambda_0(x) = 1/(1 - D_0(x))."
+    - name: "constants"
+      informal: "For all kinetic constants 1 < r^2 <= 2, and f_tQ is in F and strictly concave on [0,infinity), with f_tQ'(0) = c and f_tQ''(0) = -2 c K_M/(K_M+E)^2. Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there."
+    - name: "models_well_posed"
+      informal: "For all kinetic constants, L, n >= 1, S0 > 0 and f in F, the full model with L enzymes and the reduced chain with n stages have solutions for all t >= 0, and each has only one. The error, which Lean defines as a supremum over all solutions, is the least upper bound of |S_L(t) - x_n(t)|/S0 over t >= 0 for these solutions, and it is at most 1. Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. The full mass-action model has L >= 1 identical enzymes, dose S0 > 0 and final product S_L. The reduced chain has n >= 1 one-variable stages, all with the law f in F, the same dose, and final product x_n. The error E_L(f,n;S0) is the supremum of |S_L(t) - x_n(t)|/S0 over t >= 0."
+    - name: "errors_well_defined"
+      informal: "For all kinetic constants and f in F: for L, n >= 1 the worst error over all doses is the least upper bound of |S_L(t) - x_n(t)|/S0 over all S0 > 0 and t >= 0, and it lies in [0,1]. For every stage plan N, e(f,N) is the least upper bound over S0 > 0 of the upper limits that define it, and 0 <= e(f,N) <= U(f,N) <= 1. Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. The full mass-action model has L >= 1 identical enzymes, dose S0 > 0 and final product S_L. The reduced chain has n >= 1 one-variable stages, all with the law f in F, the same dose, and final product x_n. The error E_L(f,n;S0) is the supremum of |S_L(t) - x_n(t)|/S0 over t >= 0. A stage plan N gives N_L >= 1 for each L >= 1. e(f,N) is the supremum over S0 > 0 of the upper limit of E_L(f,N_L;S0) as L -> infinity, and U(f,N) is the upper limit as L -> infinity of the supremum over S0 > 0 of E_L(f,N_L;S0)."
+    - name: "responses_well_defined"
+      informal: "For all kinetic constants and theta > 1/c: a(theta) is a finite least upper bound and positive. If rho > 0 and f in F has f'(0) = rho c, then b_f(theta) is positive whenever it is finite, and the number 1 - min(a(theta),b_f(theta))/max(a(theta),b_f(theta)), read as 1 if b_f(theta) is infinite, lies in [0,1]. Setting: k_on, k_cat, E > 0, k_off >= 0, K_M = (k_off+k_cat)/k_on, c = k_cat E/(K_M+E), r^2 = 1/(1 - 2 k_cat E/(k_on (E+K_M)^2)), and f_tQ(u) = (k_cat/2)(E + K_M + u - sqrt((E+K_M+u)^2 - 4Eu)). F is the class of f that are C^2 on [0,infinity) with f(0) = 0 and f' > 0 there. For theta > 1/c, a(theta) is the supremum of theta f_tQ(w) - w over w >= 0, and b_f(theta) is the supremum of theta f(w/rho) - w over w >= 0, possibly infinite."

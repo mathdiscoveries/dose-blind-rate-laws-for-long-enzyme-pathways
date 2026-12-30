@@ -1,0 +1,2009 @@
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.A_le_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.B_le_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.C_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.anti_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.cplx_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.cplx_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.dA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.dB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.exists_antideriv_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.exists_fullH_cube_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.fullH_deriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.fullH_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.fullH_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.fullY_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.ge_of_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.hasDerivAt_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.hasDerivAt_fullH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.hasDerivAt_subs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.initA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.initB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.isFull' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.le_dose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.le_of_super' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.main_err_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.mass_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.obeys' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.one_err_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.prim_qss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.prim_qss_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.subs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.subs_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.sum_offs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.sum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.sum_sq_le_fullH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.transportData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.unifLim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.FullChain.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity.tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity.tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity.tendsto_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dS0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dSL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.init0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.initC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.initS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.antitoneOn_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.const_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.continuousOn_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.continuousOn_deriv₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.curv0_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.div_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.exists_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.exists_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.exists_linear_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.exists_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.exp_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.hasDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.hasDerivAt_exp_neg_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.hasDeriv₂' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.le_slope_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.slope0_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw.sub_psi_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.d0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.dn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.dx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.init' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.init0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.E_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.KM_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.R_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.beta_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.beta_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.beta_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.bind_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.bind_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.bind_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.bind_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.bind_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.continuousOn_qss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.continuous_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.curv0_fTQ_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.d2tQ_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.dTQ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.dev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.disc_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.disc_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.flux_bind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.hasDerivAt_bind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.hasDerivAt_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.hasDerivAt_sqrt_disc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.isLaw_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kcat_mul_bind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kcat_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.koff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kon_mul_KM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kon_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.le_qss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.lin_err' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.one_lt_rsq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.qss_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.qss_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.qss_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq_le_two_and' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.speed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.sq_sqrt_disc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.sqrt_disc_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.strictMono_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.two_spread_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam_eq_best' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam_rsq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.C_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.dp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.dq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.initp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.initq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.p_le_q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.q_le_p' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.transportData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.NormChain.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.le_dose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.le_exp_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.le_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.le_of_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Obeys.super' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_comparable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_mono_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_neg_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_neg_le_Phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_neg_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_pos'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_strictMono_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_strictMono_left'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_strictMono_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_strictMono_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_sub_P_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.P_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_lt_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_lt_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_neg_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_sub_div_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_sub_le_P_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.affine_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.anti_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.diff_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.err_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.exists_antideriv_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.ge_of_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.hasDerivAt_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.hasDerivAt_psi_M' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.hasDerivAt_redH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.init' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.isRed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.le_dose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.le_of_super' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.obeys' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.rate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.sum_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.sum_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.transportData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.unifLim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.RedChain.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.HasDensity_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.HasDensity_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsFull_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsFull_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsLam_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsLam_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsLaw_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsLaw_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsPlan_fails' does not depend on any axioms
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsPlan_holds' does not depend on any axioms
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsRed_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.IsRed_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.KM_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.KM_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.Kin_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.Kin_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.Lam_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.Lam_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.P_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.P_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.Phi_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.Phi_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.W_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.W_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.aResp_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.aResp_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.bResp_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.bResp_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.c_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.c_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.constants_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.curv0_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.curv0_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.delta_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.delta_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.dose_uniform_reduction_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.eFix_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.eFix_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.err_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.err_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.errors_well_defined_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.errors_well_defined_parts_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.exact_reduction_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.fTQ_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.fTQ_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.flux_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.flux_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.kernel_theorem_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.kernel_theorem_range_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.lam0_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.lam0_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.lam_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.lam_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.models_well_posed_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.respGap_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.respGap_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.respSet_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.respSet_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.responses_well_defined_law_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.responses_well_defined_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.rsq_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.rsq_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.slope0_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.slope0_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.uErr_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.uErr_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.uniform_exactness_condition_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.worstErr_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.Sanity.worstErr_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.dχ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.dω' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.err_main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.err_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.exists_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.hasDerivAt_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.initχ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.initω' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.le_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.p_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.q_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.sum_gap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.sum_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.sum_weight_Ico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.sum_weight_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.tendsto_seq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.transport_charFun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.weightSum_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.weightSum_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.weight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.κ_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.χ0_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.χ_le_ω' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.TransportData.ω_le_χ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.UnifLim.tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.UnifLim.tendsto_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_le_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_le_eFix_and' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_le_errSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_errSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_errSup_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_errSup_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_gapSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_half'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_of_lam_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_of_one_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.W_two_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_P_neg_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_P_neg_sub_le'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_P_sub_P_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_Phi_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_clamp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_dev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_dev_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_exp_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_min_sub_min_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.abs_min_sub_min_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.arg_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.arg_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.arg_eq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.arg_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.arg_window_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.atoms_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.bddAbove_respSet_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.bestLaw_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.best_of_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.best_of_one_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.best_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.charFun_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.chord_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.clamp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.clamp_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.clamp_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.clamp_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.clamp_of_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuousAt_P' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuousAt_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuousOn_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuousOn_gapSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuousOn_gapSup'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuousOn_gapSup_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuous_P_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuous_Phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuous_clamp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuous_exp_expo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuous_phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuous_psi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.continuous_wgt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.coupled_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.curv0_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.decay_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_bddAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_le_gapSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_lt_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_lt_gapSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.density_of_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.devSet_bddAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.devSet_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix_eq_errSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix_isLUB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix_le_uErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.ell_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.entropy_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eq_fTQ_of_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eq_of_same_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eq_zero_of_deriv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSet_bddAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSet_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_best' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_eq_W_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_of_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_one_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errSup_one_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errTimes_isLUB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errTimes_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_eventually_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_le_worstErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_set_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_tendsto_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.err_tendsto_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eventually_err_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eventually_err_le_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.eventually_gapSup_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exact_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exactness_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.existsUnique_isLam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_P_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_antideriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_delta_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_fullChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_gapSup_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_gap_le_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_global_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_isLam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_isLam_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_large_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_large_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_linChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_lower_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_lt_abs_dev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_overshoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_perturb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_perturb_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_pos_mem_respSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_redChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_redStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_seqChain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_strict_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exists_undershoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exp_mul_one_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.exp_mul_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.fTQ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.fTQ_le_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.fTQ_lt_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.four_Phi_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.frontSet_bddAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.frontSet_eq_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.front_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.front_fTQ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.front_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.front_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.fullS_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.fullS_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapMax_isLUB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapMax_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapMax_le_uErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapMax_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapMax_of_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSet_bddAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSet_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_le_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_self_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_two_one_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.gapSup_two_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.half_le_P_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.half_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDensity_ceil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDensity_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDensity_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDensity_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDensity_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_P' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_Phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_Phi_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_avg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_ell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_haz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_kl_Phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_kl_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_kl_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_log_Phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_log_Phi_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_mu' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_posPart_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_prim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.hasDerivAt_psi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.haz_div_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.haz_le_sqrt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.haz_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.haz_mul_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.haz_mul_sub_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.haz_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.integral_exp_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.integral_wgt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isBoundedUnder_of_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isCoboundedUnder_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isDrive_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isFull_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLam_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLam_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLam_lam_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLam_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLam_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLaw_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLaw_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isLaw_of_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isPlan_ceil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isPlan_id' does not depend on any axioms
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isProbabilityMeasure_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.isRed_sampleRed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kap_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kap_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kap_mul_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kap_mul_ge'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_le_segment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.kl_undershoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam_exists_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam_lt_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam_lt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_errSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_fTQ_of_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_gapSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.le_uErr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.limit_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.limsup_err_le_uErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.limsup_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.limsup_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.log_Phi_neg_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.log_Phi_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.log_mix_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.log_mix_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.log_mix_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.log_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.log_sqrt_two_pi_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.lt_haz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.lt_lam_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.min_front_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mix_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mix_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.monotoneOn_of_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mu_div_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mu_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mu_eq_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mu_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mu_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mu_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_P_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_Phi_neg_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_gap_le_of_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_haz_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_le_div_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_phi_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_phi_le_Phi_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.mul_phi_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.neg_log_two_le_entropy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.no_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.nonpos_of_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.nonpos_of_deriv'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.nonpos_of_deriv_before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.norm_sub_exp_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.not_bddAbove_respSet_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.not_forall_Phi_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.not_hasDensity_id_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_lt_lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_lt_lam0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_lt_lam_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_lt_mix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_lt_one_div'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_sub_P_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_sub_delta_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_sub_inv_strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_sub_min_Lam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.one_sub_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_eq_pdf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_le_Phi_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.phi_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.pos_of_strictAnti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prodR_div_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prodR_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prodR_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prodS_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prodS_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.prod_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.profile_rigid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_P_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.psi_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.quad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.redBeta_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.redBeta_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.redX_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.redX_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap_bestLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet_bestLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet_zero_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sampleKin_KM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sampleKin_R' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sampleKin_aResp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sampleKin_c' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sampleKin_d2tQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sampleKin_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sampleKin_rsq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.size_dev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.size_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.size_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.size_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.small_of_obeys' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.speed_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.speed_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.speed_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.spread_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.spread_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.spread_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sqrt_two_pi_mul_phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.step_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.strictConcaveOn_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.strictMonoOn_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sub_le_mul_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sub_lt_mul_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sum_cube_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sum_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sum_diff_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sum_pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.sum_sq_cube_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.symb_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.symb_norm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.symb_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tail_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_P_atBot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_P_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_P_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_P_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_Phi_atBot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_Phi_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_Phi_neg_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_atTop_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_err_of_worstErr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_mul_phi_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_of_P' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_phi_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_self_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_sqrt_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_worstErr_fTQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tendsto_zero_of_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.theta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tilt_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.tilt_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.two_mul_exp_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr_bestLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr_eq_W_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr_eq_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr_le_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr_of_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.undershoot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.undershoot_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.unifLim_of_psi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uniform_of_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.uniform_of_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.weightSum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.wgt_mul_expo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.wgt_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.window_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr_eventually_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr_isLUB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

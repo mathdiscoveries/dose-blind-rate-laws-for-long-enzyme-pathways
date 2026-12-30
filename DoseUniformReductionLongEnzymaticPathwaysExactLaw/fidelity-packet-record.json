@@ -1,0 +1,318 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "6c60f743fe87faad748d135187606607e207aaa9f60e265e00972d99b4cff273",
+    "lake-manifest.json": "50ed08d5291615a977e66d33c34a29772157d55eb7dd718e39674b8d1cae34a7",
+    "lakefile.toml": "9d5f62c63de39e078052fa8a3df88429d0652b31f0bc77a166bd8bbdd4ce41fa",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "43f4ca8e7c6cc48715ed4cca6ac8c6ed6a924629b50b1b34474b8fc66d151009",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+        "details": [
+          "Real.sqrt",
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw",
+        "details": [
+          "derivWithin"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.mk",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.rec",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.KM",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.c",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.W",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+        "details": [
+          "Real.sqrt",
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam",
+        "details": [
+          "Exists.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam0",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0",
+        "details": [
+          "derivWithin"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants": "∃ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin), True",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction": "True",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined": "∃ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (f : ℝ → ℝ) (_ : DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f), True",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.exact_reduction": "∃ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin), True",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem": "∃ (x : ℝ) (_ : 1 < x), True",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed": "∃ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (S0 : ℝ) (_ : 0 < S0) (L : ℕ) (_ : 1 ≤ L) (f : ℝ → ℝ) (_ : DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f) (n : ℕ) (_ : 1 ≤ n), True",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined": "∃ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (θ : ℝ) (_ : 1 / k.c < θ), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants": "0a618430dd96a401588ec229c1fa1b7444911040d64b8b7d3a43c1d3dc7582b3",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction": "48797d38b5644ba60069c557ff412d4e92db7a9709c91bd67ea8743bb6f91b0e",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined": "7c87901d0f37a7e0995e6dddec7a771be7eea5aeb23df1220d025ba2d25d810f",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.exact_reduction": "5f6ee70e34f783377448ad68e6f5db947e2f8036c1275510e0023c1d55e89bbd",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem": "6be11052310ae14c81095cd0ab1191b604c8fbf8f0e294fba108ccce1f71265c",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed": "38e33b57e4adb22029393b699b222b92c296ea31cead29c6e781dd2394c905b5",
+      "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined": "5884b20fa4415ff4aa2e8f1384e6b5e51faa7060a1956546d703e67a6949683b"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "DoseUniformReductionLongEnzymaticPathwaysExactLaw"
+}

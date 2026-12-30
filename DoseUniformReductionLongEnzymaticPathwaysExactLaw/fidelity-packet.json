@@ -1,0 +1,779 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity",
+      "type": "(ℕ → ℕ) → ℝ → Prop",
+      "value": "fun (N : ℕ → ℕ) (ρ : ℝ) => (fun (L : ℕ) => ↑(N L) - ρ * ↑L) =o[Filter.atTop] fun (L : ℕ) => √↑L",
+      "value_typed": "fun (N : ℕ → ℕ) (ρ : ℝ) => (fun (L : ℕ) => (↑(N L) : ℝ) - ρ * (↑L : ℝ)) =o[Filter.atTop] fun (L : ℕ) => √(↑L : ℝ)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "init0",
+              "type": "S 0 0 = S0"
+            },
+            {
+              "binder": "explicit",
+              "name": "initS",
+              "type": "∀ (i : ℕ), 1 ≤ i → i ≤ L → S i 0 = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "initC",
+              "type": "∀ (i : ℕ), 1 ≤ i → i ≤ L → C i 0 = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "dS0",
+              "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (S 0) (-DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C 1 t) (Set.Ici 0) t"
+            },
+            {
+              "binder": "explicit",
+              "name": "dS",
+              "type": "∀ (i : ℕ), 1 ≤ i → i < L → ∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (S i) (k.kcat * C i t - DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C (i + 1) t) (Set.Ici 0) t"
+            },
+            {
+              "binder": "explicit",
+              "name": "dSL",
+              "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (S L) (k.kcat * C L t) (Set.Ici 0) t"
+            },
+            {
+              "binder": "explicit",
+              "name": "dC",
+              "type": "∀ (i : ℕ), 1 ≤ i → i ≤ L → ∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (C i) (DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C i t - k.kcat * C i t) (Set.Ici 0) t"
+            }
+          ],
+          "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.mk",
+          "type": "∀ {k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin} {L : ℕ} {S0 : ℝ} {S C : ℕ → ℝ → ℝ},\n  S 0 0 = S0 →\n    (∀ (i : ℕ), 1 ≤ i → i ≤ L → S i 0 = 0) →\n      (∀ (i : ℕ), 1 ≤ i → i ≤ L → C i 0 = 0) →\n        (∀ (t : ℝ),\n            0 ≤ t →\n              HasDerivWithinAt (S 0) (-DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C 1 t) (Set.Ici 0)\n                t) →\n          (∀ (i : ℕ),\n              1 ≤ i →\n                i < L →\n                  ∀ (t : ℝ),\n                    0 ≤ t →\n                      HasDerivWithinAt (S i)\n                        (k.kcat * C i t - DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C (i + 1) t)\n                        (Set.Ici 0) t) →\n            (∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (S L) (k.kcat * C L t) (Set.Ici 0) t) →\n              (∀ (i : ℕ),\n                  1 ≤ i →\n                    i ≤ L →\n                      ∀ (t : ℝ),\n                        0 ≤ t →\n                          HasDerivWithinAt (C i)\n                            (DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C i t - k.kcat * C i t)\n                            (Set.Ici 0) t) →\n                DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull k L S0 S C"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "init0",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.init0",
+          "type": "S 0 0 = S0"
+        },
+        {
+          "binder": "explicit",
+          "name": "initS",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.initS",
+          "type": "∀ (i : ℕ), 1 ≤ i → i ≤ L → S i 0 = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "initC",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.initC",
+          "type": "∀ (i : ℕ), 1 ≤ i → i ≤ L → C i 0 = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "dS0",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dS0",
+          "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (S 0) (-DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C 1 t) (Set.Ici 0) t"
+        },
+        {
+          "binder": "explicit",
+          "name": "dS",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dS",
+          "type": "∀ (i : ℕ), 1 ≤ i → i < L → ∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (S i) (k.kcat * C i t - DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C (i + 1) t) (Set.Ici 0) t"
+        },
+        {
+          "binder": "explicit",
+          "name": "dSL",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dSL",
+          "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (S L) (k.kcat * C L t) (Set.Ici 0) t"
+        },
+        {
+          "binder": "explicit",
+          "name": "dC",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull.dC",
+          "type": "∀ (i : ℕ), 1 ≤ i → i ≤ L → ∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (C i) (DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux k S C i t - k.kcat * C i t) (Set.Ici 0) t"
+        }
+      ],
+      "kind": "structure",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → ℕ → ℝ → (ℕ → ℝ → ℝ) → (ℕ → ℝ → ℝ) → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+      "type": "ℝ → ℝ → Prop",
+      "value": "fun (x l : ℝ) =>\n  1 < l ∧\n    sSup\n        {d : ℝ |\n          ∃ (R : ℝ) (z : ℝ),\n            0 < R ∧\n              d =\n                DoseUniformReductionLongEnzymaticPathwaysExactLaw.P z R -\n                  DoseUniformReductionLongEnzymaticPathwaysExactLaw.P (z / √x) (l * R / x)} =\n      1 - 1 / l"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw",
+      "type": "(ℝ → ℝ) → Prop",
+      "value": "fun (f : ℝ → ℝ) => ContDiffOn ℝ 2 f (Set.Ici 0) ∧ f 0 = 0 ∧ ∀ (u : ℝ), 0 ≤ u → 0 < derivWithin f (Set.Ici 0) u"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsPlan",
+      "type": "(ℕ → ℕ) → Prop",
+      "value": "fun (N : ℕ → ℕ) => ∀ (L : ℕ), 1 ≤ L → 1 ≤ N L"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "init0",
+              "type": "x 0 0 = S0"
+            },
+            {
+              "binder": "explicit",
+              "name": "init",
+              "type": "∀ (i : ℕ), 1 ≤ i → i ≤ n → x i 0 = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "nonneg",
+              "type": "∀ i ≤ n, ∀ (t : ℝ), 0 ≤ t → 0 ≤ x i t"
+            },
+            {
+              "binder": "explicit",
+              "name": "d0",
+              "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x 0) (-f (x 0 t)) (Set.Ici 0) t"
+            },
+            {
+              "binder": "explicit",
+              "name": "dx",
+              "type": "∀ (i : ℕ), 1 ≤ i → i < n → ∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x i) (f (x (i - 1) t) - f (x i t)) (Set.Ici 0) t"
+            },
+            {
+              "binder": "explicit",
+              "name": "dn",
+              "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x n) (f (x (n - 1) t)) (Set.Ici 0) t"
+            }
+          ],
+          "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.mk",
+          "type": "∀ {f : ℝ → ℝ} {n : ℕ} {S0 : ℝ} {x : ℕ → ℝ → ℝ},\n  x 0 0 = S0 →\n    (∀ (i : ℕ), 1 ≤ i → i ≤ n → x i 0 = 0) →\n      (∀ i ≤ n, ∀ (t : ℝ), 0 ≤ t → 0 ≤ x i t) →\n        (∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x 0) (-f (x 0 t)) (Set.Ici 0) t) →\n          (∀ (i : ℕ),\n              1 ≤ i → i < n → ∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x i) (f (x (i - 1) t) - f (x i t)) (Set.Ici 0) t) →\n            (∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x n) (f (x (n - 1) t)) (Set.Ici 0) t) →\n              DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed f n S0 x"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "init0",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.init0",
+          "type": "x 0 0 = S0"
+        },
+        {
+          "binder": "explicit",
+          "name": "init",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.init",
+          "type": "∀ (i : ℕ), 1 ≤ i → i ≤ n → x i 0 = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "nonneg",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.nonneg",
+          "type": "∀ i ≤ n, ∀ (t : ℝ), 0 ≤ t → 0 ≤ x i t"
+        },
+        {
+          "binder": "explicit",
+          "name": "d0",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.d0",
+          "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x 0) (-f (x 0 t)) (Set.Ici 0) t"
+        },
+        {
+          "binder": "explicit",
+          "name": "dx",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.dx",
+          "type": "∀ (i : ℕ), 1 ≤ i → i < n → ∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x i) (f (x (i - 1) t) - f (x i t)) (Set.Ici 0) t"
+        },
+        {
+          "binder": "explicit",
+          "name": "dn",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.dn",
+          "type": "∀ (t : ℝ), 0 ≤ t → HasDerivWithinAt (x n) (f (x (n - 1) t)) (Set.Ici 0) t"
+        }
+      ],
+      "kind": "structure",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed",
+      "type": "(ℝ → ℝ) → ℕ → ℝ → (ℕ → ℝ → ℝ) → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "kon",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "kcat",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "E",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "koff",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "kon_pos",
+              "type": "0 < kon"
+            },
+            {
+              "binder": "explicit",
+              "name": "kcat_pos",
+              "type": "0 < kcat"
+            },
+            {
+              "binder": "explicit",
+              "name": "E_pos",
+              "type": "0 < E"
+            },
+            {
+              "binder": "explicit",
+              "name": "koff_nonneg",
+              "type": "0 ≤ koff"
+            }
+          ],
+          "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.mk",
+          "type": "(kon kcat E koff : ℝ) → 0 < kon → 0 < kcat → 0 < E → 0 ≤ koff → DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "kon",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kon",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "kcat",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kcat",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "E",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.E",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "koff",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.koff",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "kon_pos",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kon_pos",
+          "type": "0 < kon"
+        },
+        {
+          "binder": "explicit",
+          "name": "kcat_pos",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.kcat_pos",
+          "type": "0 < kcat"
+        },
+        {
+          "binder": "explicit",
+          "name": "E_pos",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.E_pos",
+          "type": "0 < E"
+        },
+        {
+          "binder": "explicit",
+          "name": "koff_nonneg",
+          "projection": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.koff_nonneg",
+          "type": "0 ≤ koff"
+        }
+      ],
+      "kind": "structure",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.KM",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) => (k.koff + k.kcat) / k.kon"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.c",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) => k.kcat * k.E / (k.KM + k.E)"
+    },
+    {
+      "equations": [
+        {
+          "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ.eq_1",
+          "statement": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (u : ℝ), k.fTQ u = k.kcat / 2 * (k.E + k.KM + u - √((k.E + k.KM + u) ^ 2 - 4 * k.E * u))"
+        }
+      ],
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → ℝ → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (u : ℝ) =>\n  k.kcat / 2 * (k.E + k.KM + u - √((k.E + k.KM + u) ^ 2 - 4 * k.E * u))"
+    },
+    {
+      "equations": [
+        {
+          "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq.eq_1",
+          "statement": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin), k.rsq = 1 / (1 - 2 * k.kcat * k.E / (k.kon * (k.E + k.KM) ^ 2))"
+        }
+      ],
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) =>\n  1 / (1 - 2 * k.kcat * k.E / (k.kon * (k.E + k.KM) ^ 2))"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → ℝ → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (ρ : ℝ) =>\n  if ρ = k.rsq then 1\n  else\n    if ρ < k.rsq then DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam (k.rsq / ρ)\n    else 1 / DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam (ρ / k.rsq)"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (z q : ℝ) =>\n  if q = 0 then DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi z\n  else\n    1 / q *\n      Real.log\n        (DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi (-z) +\n          Real.exp q * DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi z)"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi",
+      "type": "ℝ → ℝ",
+      "value": "fun (z : ℝ) => ↑(ProbabilityTheory.cdf (ProbabilityTheory.gaussianReal 0 1)) z",
+      "value_typed": "fun (z : ℝ) => (↑(ProbabilityTheory.cdf (ProbabilityTheory.gaussianReal 0 1)) : ℝ → ℝ) z"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.W",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) =>\n  if x = 1 then 0\n  else\n    if 1 < x then 1 - 1 / DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam x\n    else 1 - 1 / DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam (1 / x)"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → ℝ → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (θ : ℝ) =>\n  sSup (DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet k.fTQ 1 θ)"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp",
+      "type": "(ℝ → ℝ) → ℝ → ℝ → ℝ",
+      "value": "fun (f : ℝ → ℝ) (ρ θ : ℝ) => sSup (DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet f ρ θ)"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.curv0",
+      "type": "(ℝ → ℝ) → ℝ",
+      "value": "fun (f : ℝ → ℝ) => iteratedDerivWithin 2 f (Set.Ici 0) 0"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) =>\n  sSup\n    {d : ℝ |\n      ∃ (z : ℝ),\n        d =\n          DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi z -\n            DoseUniformReductionLongEnzymaticPathwaysExactLaw.Phi (z / √x)}"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → (ℝ → ℝ) → (ℕ → ℕ) → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (f : ℝ → ℝ) (N : ℕ → ℕ) =>\n  sSup\n    {y : ℝ |\n      ∃ (S0 : ℝ),\n        0 < S0 ∧\n          y =\n            Filter.limsup (fun (L : ℕ) => DoseUniformReductionLongEnzymaticPathwaysExactLaw.err k f L (N L) S0)\n              Filter.atTop}"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → (ℝ → ℝ) → ℕ → ℕ → ℝ → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (f : ℝ → ℝ) (L n : ℕ) (S0 : ℝ) =>\n  sSup\n    {y : ℝ |\n      ∃ (S : ℕ → ℝ → ℝ) (C : ℕ → ℝ → ℝ) (x : ℕ → ℝ → ℝ) (t : ℝ),\n        DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull k L S0 S C ∧\n          DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed f n S0 x ∧ 0 ≤ t ∧ y = |S L t - x n t| / S0}"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → (ℕ → ℝ → ℝ) → (ℕ → ℝ → ℝ) → ℕ → ℝ → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (S C : ℕ → ℝ → ℝ) (i : ℕ) (t : ℝ) =>\n  k.kon * S (i - 1) t * (k.E - C i t) - k.koff * C i t"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) => if h : ∃ (l : ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam x l then h.choose else 1"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam0",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) => 1 / (1 - DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta x)"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → (ℝ → ℝ) → ℝ → ℝ → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (f : ℝ → ℝ) (ρ θ : ℝ) =>\n  if BddAbove (DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet f ρ θ) then\n    1 -\n      min (DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp k θ)\n          (DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp f ρ θ) /\n        max (DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp k θ)\n          (DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp f ρ θ)\n  else 1"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet",
+      "type": "(ℝ → ℝ) → ℝ → ℝ → Set ℝ",
+      "value": "fun (f : ℝ → ℝ) (ρ θ : ℝ) => {y : ℝ | ∃ (w : ℝ), 0 ≤ w ∧ y = θ * f (w / ρ) - w}"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0",
+      "type": "(ℝ → ℝ) → ℝ",
+      "value": "fun (f : ℝ → ℝ) => derivWithin f (Set.Ici 0) 0"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → (ℝ → ℝ) → (ℕ → ℕ) → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (f : ℝ → ℝ) (N : ℕ → ℕ) =>\n  Filter.limsup (fun (L : ℕ) => DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr k f L (N L)) Filter.atTop"
+    },
+    {
+      "kind": "def",
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr",
+      "type": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin → (ℝ → ℝ) → ℕ → ℕ → ℝ",
+      "value": "fun (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (f : ℝ → ℝ) (L n : ℕ) =>\n  sSup {y : ℝ | ∃ (S0 : ℝ), 0 < S0 ∧ y = DoseUniformReductionLongEnzymaticPathwaysExactLaw.err k f L n S0}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam",
+      "details": [
+        "Real.sqrt",
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw",
+      "details": [
+        "derivWithin"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.mk",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed.rec",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.KM",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.c",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.fTQ",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin.rsq",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.P",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.W",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta",
+      "details": [
+        "Real.sqrt",
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.err",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.flux",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam",
+      "details": [
+        "Exists.choose"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0",
+      "details": [
+        "derivWithin"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.constants",
+      "statement": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin), (1 < k.rsq ∧ k.rsq ≤ 2) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw k.fTQ ∧ StrictConcaveOn ℝ (Set.Ici 0) k.fTQ ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0 k.fTQ = k.c ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.curv0 k.fTQ = -(2 * k.c * k.KM) / (k.KM + k.E) ^ 2",
+      "statement_sha256": "0a618430dd96a401588ec229c1fa1b7444911040d64b8b7d3a43c1d3dc7582b3"
+    },
+    {
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.dose_uniform_reduction",
+      "statement": "(∀ (x : ℝ), 1 < x → DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam x (DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam x) ∧ ∀ (l : ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam x l → l = DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam x) ∧ ∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin), (∀ (f : ℝ → ℝ) (N : ℕ → ℕ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f → DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsPlan N → (Filter.Tendsto (fun (L : ℕ) => DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr k f L (N L)) Filter.atTop (nhds 0) ↔ DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity N k.rsq ∧ ∀ (u : ℝ), 0 ≤ u → f u = k.fTQ (k.rsq * u))) ∧ ∀ (ρ : ℝ) (N : ℕ → ℕ), 0 < ρ → DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsPlan N → DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity N ρ → IsLeast {y : ℝ | ∃ (f : ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f ∧ y = DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr k f N} (DoseUniformReductionLongEnzymaticPathwaysExactLaw.W (ρ / k.rsq)) ∧ IsLeast {y : ℝ | ∃ (f : ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f ∧ y = DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix k f N} (DoseUniformReductionLongEnzymaticPathwaysExactLaw.W (ρ / k.rsq)) ∧ (DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw fun (u : ℝ) => k.fTQ (DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam k ρ * ρ * u) / DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam k ρ) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr k (fun (u : ℝ) => k.fTQ (DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam k ρ * ρ * u) / DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam k ρ) N = DoseUniformReductionLongEnzymaticPathwaysExactLaw.W (ρ / k.rsq) ∧ ∀ (f : ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f → ConcaveOn ℝ (Set.Ici 0) f → DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0 f = ρ * k.c → DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr k f N = max (DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix k f N) (sSup {y : ℝ | ∃ (θ : ℝ), 1 / k.c < θ ∧ y = DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap k f ρ θ}) ∧ (DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr k f N = DoseUniformReductionLongEnzymaticPathwaysExactLaw.W (ρ / k.rsq) ↔ DoseUniformReductionLongEnzymaticPathwaysExactLaw.curv0 f = DoseUniformReductionLongEnzymaticPathwaysExactLaw.Lam k ρ * ρ ^ 2 * DoseUniformReductionLongEnzymaticPathwaysExactLaw.curv0 k.fTQ ∧ ∀ (θ : ℝ), 1 / k.c < θ → BddAbove (DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet f ρ θ) ∧ 1 - DoseUniformReductionLongEnzymaticPathwaysExactLaw.W (ρ / k.rsq) ≤ DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp f ρ θ / DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp k θ ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp f ρ θ / DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp k θ ≤ 1 / (1 - DoseUniformReductionLongEnzymaticPathwaysExactLaw.W (ρ / k.rsq)))",
+      "statement_sha256": "48797d38b5644ba60069c557ff412d4e92db7a9709c91bd67ea8743bb6f91b0e"
+    },
+    {
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.errors_well_defined",
+      "statement": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (f : ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f → (∀ (L n : ℕ), 1 ≤ L → 1 ≤ n → IsLUB {y : ℝ | ∃ (S0 : ℝ) (S : ℕ → ℝ → ℝ) (C : ℕ → ℝ → ℝ) (x : ℕ → ℝ → ℝ) (t : ℝ), 0 < S0 ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull k L S0 S C ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed f n S0 x ∧ 0 ≤ t ∧ y = |S L t - x n t| / S0} (DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr k f L n) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr k f L n ∈ Set.Icc 0 1) ∧ ∀ (N : ℕ → ℕ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsPlan N → IsLUB {y : ℝ | ∃ (S0 : ℝ), 0 < S0 ∧ y = Filter.limsup (fun (L : ℕ) => DoseUniformReductionLongEnzymaticPathwaysExactLaw.err k f L (N L) S0) Filter.atTop} (DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix k f N) ∧ 0 ≤ DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix k f N ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.eFix k f N ≤ DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr k f N ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.uErr k f N ≤ 1",
+      "statement_sha256": "7c87901d0f37a7e0995e6dddec7a771be7eea5aeb23df1220d025ba2d25d810f"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.exact_reduction",
+      "statement": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin), (DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw fun (u : ℝ) => k.fTQ (k.rsq * u)) ∧ (DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsPlan fun (L : ℕ) => ⌈k.rsq * ↑L⌉₊) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity (fun (L : ℕ) => ⌈k.rsq * ↑L⌉₊) k.rsq ∧ Filter.Tendsto (fun (L : ℕ) => DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr k (fun (u : ℝ) => k.fTQ (k.rsq * u)) L ⌈k.rsq * ↑L⌉₊) Filter.atTop (nhds 0)",
+      "statement_sha256": "5f6ee70e34f783377448ad68e6f5db947e2f8036c1275510e0023c1d55e89bbd",
+      "statement_typed": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin), (DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw fun (u : ℝ) => k.fTQ (k.rsq * u)) ∧ (DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsPlan fun (L : ℕ) => ⌈k.rsq * (↑L : ℝ)⌉₊) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.HasDensity (fun (L : ℕ) => ⌈k.rsq * (↑L : ℝ)⌉₊) k.rsq ∧ Filter.Tendsto (fun (L : ℕ) => DoseUniformReductionLongEnzymaticPathwaysExactLaw.worstErr k (fun (u : ℝ) => k.fTQ (k.rsq * u)) L ⌈k.rsq * (↑L : ℝ)⌉₊) Filter.atTop (nhds 0)"
+    },
+    {
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.kernel_theorem",
+      "statement": "∀ (x : ℝ), 1 < x → (0 < DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta x ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta x < 1) ∧ (∃! l : ℝ, DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam x l) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLam x (DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam x) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam0 x < DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam x ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.delta x < DoseUniformReductionLongEnzymaticPathwaysExactLaw.W x ∧ ∀ (l : ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.lam0 x ≤ l → IsLUB {d : ℝ | ∃ (R : ℝ) (z : ℝ), 0 < R ∧ d = DoseUniformReductionLongEnzymaticPathwaysExactLaw.P (z / √x) (l * R / x) - DoseUniformReductionLongEnzymaticPathwaysExactLaw.P z R} (1 - 1 / l)",
+      "statement_sha256": "6be11052310ae14c81095cd0ab1191b604c8fbf8f0e294fba108ccce1f71265c"
+    },
+    {
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.models_well_posed",
+      "statement": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (S0 : ℝ), 0 < S0 → ∀ (L : ℕ), 1 ≤ L → ∀ (f : ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f → ∀ (n : ℕ), 1 ≤ n → ∃ (S : ℕ → ℝ → ℝ) (C : ℕ → ℝ → ℝ) (x : ℕ → ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull k L S0 S C ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed f n S0 x ∧ (∀ (S' C' : ℕ → ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsFull k L S0 S' C' → ∀ (t : ℝ), 0 ≤ t → (∀ i ≤ L, S' i t = S i t) ∧ ∀ (i : ℕ), 1 ≤ i → i ≤ L → C' i t = C i t) ∧ (∀ (x' : ℕ → ℝ → ℝ), DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsRed f n S0 x' → ∀ (t : ℝ), 0 ≤ t → ∀ i ≤ n, x' i t = x i t) ∧ IsLUB {y : ℝ | ∃ (t : ℝ), 0 ≤ t ∧ y = |S L t - x n t| / S0} (DoseUniformReductionLongEnzymaticPathwaysExactLaw.err k f L n S0) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.err k f L n S0 ≤ 1",
+      "statement_sha256": "38e33b57e4adb22029393b699b222b92c296ea31cead29c6e781dd2394c905b5"
+    },
+    {
+      "name": "DoseUniformReductionLongEnzymaticPathwaysExactLaw.responses_well_defined",
+      "statement": "∀ (k : DoseUniformReductionLongEnzymaticPathwaysExactLaw.Kin) (θ : ℝ), 1 / k.c < θ → IsLUB (DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet k.fTQ 1 θ) (DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp k θ) ∧ 0 < DoseUniformReductionLongEnzymaticPathwaysExactLaw.aResp k θ ∧ ∀ (ρ : ℝ) (f : ℝ → ℝ), 0 < ρ → DoseUniformReductionLongEnzymaticPathwaysExactLaw.IsLaw f → DoseUniformReductionLongEnzymaticPathwaysExactLaw.slope0 f = ρ * k.c → (BddAbove (DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet f ρ θ) → IsLUB (DoseUniformReductionLongEnzymaticPathwaysExactLaw.respSet f ρ θ) (DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp f ρ θ) ∧ 0 < DoseUniformReductionLongEnzymaticPathwaysExactLaw.bResp f ρ θ) ∧ DoseUniformReductionLongEnzymaticPathwaysExactLaw.respGap k f ρ θ ∈ Set.Icc 0 1",
+      "statement_sha256": "5884b20fa4415ff4aa2e8f1384e6b5e51faa7060a1956546d703e67a6949683b"
+    }
+  ]
+}
