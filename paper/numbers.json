@@ -1,0 +1,438 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "least error is below that of the unscaled law",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pathway has delivered the dose 1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact chain has delivered the dose 1",
+      "ok": true
+    },
+    {
+      "detail": "0.904 against 0.905",
+      "name": "exact entry at the dose 1 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curved chain has delivered the dose 1",
+      "ok": true
+    },
+    {
+      "detail": "0.462 against 0.463",
+      "name": "curved entry at the dose 1 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain chain has delivered the dose 1",
+      "ok": true
+    },
+    {
+      "detail": "9.408 against 9.407",
+      "name": "plain entry at the dose 1 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "best chain has delivered the dose 1",
+      "ok": true
+    },
+    {
+      "detail": "8.918 against 8.918",
+      "name": "best entry at the dose 1 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pathway has delivered the dose 10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact chain has delivered the dose 10",
+      "ok": true
+    },
+    {
+      "detail": "4.859 against 4.858",
+      "name": "exact entry at the dose 10 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curved chain has delivered the dose 10",
+      "ok": true
+    },
+    {
+      "detail": "5.252 against 5.251",
+      "name": "curved entry at the dose 10 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain chain has delivered the dose 10",
+      "ok": true
+    },
+    {
+      "detail": "7.570 against 7.570",
+      "name": "plain entry at the dose 10 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "best chain has delivered the dose 10",
+      "ok": true
+    },
+    {
+      "detail": "4.511 against 4.509",
+      "name": "best entry at the dose 10 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pathway has delivered the dose 100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact chain has delivered the dose 100",
+      "ok": true
+    },
+    {
+      "detail": "2.042 against 2.041",
+      "name": "exact entry at the dose 100 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curved chain has delivered the dose 100",
+      "ok": true
+    },
+    {
+      "detail": "22.320 against 22.320",
+      "name": "curved entry at the dose 100 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain chain has delivered the dose 100",
+      "ok": true
+    },
+    {
+      "detail": "0.928 against 0.929",
+      "name": "plain entry at the dose 100 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "best chain has delivered the dose 100",
+      "ok": true
+    },
+    {
+      "detail": "8.819 against 8.818",
+      "name": "best entry at the dose 100 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pathway has delivered the dose 1000",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact chain has delivered the dose 1000",
+      "ok": true
+    },
+    {
+      "detail": "0.527 against 0.527",
+      "name": "exact entry at the dose 1000 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "curved chain has delivered the dose 1000",
+      "ok": true
+    },
+    {
+      "detail": "36.599 against 36.599",
+      "name": "curved entry at the dose 1000 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain chain has delivered the dose 1000",
+      "ok": true
+    },
+    {
+      "detail": "0.093 against 0.093",
+      "name": "plain entry at the dose 1000 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "best chain has delivered the dose 1000",
+      "ok": true
+    },
+    {
+      "detail": "9.776 against 9.776",
+      "name": "best entry at the dose 1000 has the same digits on a grid four times as fine",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "law with matched derivatives gets worse with the dose",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact chain has the smallest worst entry of the table",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "best1": {
+      "auxiliary": false,
+      "key": "best1",
+      "note": "",
+      "ratio": null,
+      "raw": "8.9",
+      "tex": "8.9",
+      "word": null
+    },
+    "best10": {
+      "auxiliary": false,
+      "key": "best10",
+      "note": "",
+      "ratio": null,
+      "raw": "4.5",
+      "tex": "4.5",
+      "word": null
+    },
+    "best100": {
+      "auxiliary": false,
+      "key": "best100",
+      "note": "",
+      "ratio": null,
+      "raw": "8.8",
+      "tex": "8.8",
+      "word": null
+    },
+    "best1000": {
+      "auxiliary": false,
+      "key": "best1000",
+      "note": "",
+      "ratio": null,
+      "raw": "9.8",
+      "tex": "9.8",
+      "word": null
+    },
+    "curved1": {
+      "auxiliary": false,
+      "key": "curved1",
+      "note": "",
+      "ratio": null,
+      "raw": "0.5",
+      "tex": "0.5",
+      "word": null
+    },
+    "curved10": {
+      "auxiliary": false,
+      "key": "curved10",
+      "note": "",
+      "ratio": null,
+      "raw": "5.3",
+      "tex": "5.3",
+      "word": null
+    },
+    "curved100": {
+      "auxiliary": false,
+      "key": "curved100",
+      "note": "",
+      "ratio": null,
+      "raw": "22.3",
+      "tex": "22.3",
+      "word": null
+    },
+    "curved1000": {
+      "auxiliary": false,
+      "key": "curved1000",
+      "note": "",
+      "ratio": null,
+      "raw": "36.6",
+      "tex": "36.6",
+      "word": null
+    },
+    "exact1": {
+      "auxiliary": false,
+      "key": "exact1",
+      "note": "",
+      "ratio": null,
+      "raw": "0.9",
+      "tex": "0.9",
+      "word": null
+    },
+    "exact10": {
+      "auxiliary": false,
+      "key": "exact10",
+      "note": "",
+      "ratio": null,
+      "raw": "4.9",
+      "tex": "4.9",
+      "word": null
+    },
+    "exact100": {
+      "auxiliary": false,
+      "key": "exact100",
+      "note": "",
+      "ratio": null,
+      "raw": "2.0",
+      "tex": "2.0",
+      "word": null
+    },
+    "exact1000": {
+      "auxiliary": false,
+      "key": "exact1000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.5",
+      "tex": "0.5",
+      "word": null
+    },
+    "fixedMatches": {
+      "auxiliary": false,
+      "key": "fixedMatches",
+      "note": "",
+      "ratio": null,
+      "raw": "463",
+      "tex": "463",
+      "word": "four hundred sixty-three"
+    },
+    "lamtwo": {
+      "auxiliary": false,
+      "key": "lamtwo",
+      "note": "",
+      "ratio": null,
+      "raw": "1.109",
+      "tex": "1.109",
+      "word": null
+    },
+    "limplain": {
+      "auxiliary": false,
+      "key": "limplain",
+      "note": "",
+      "ratio": null,
+      "raw": "12.3",
+      "tex": "12.3",
+      "word": null
+    },
+    "plain1": {
+      "auxiliary": false,
+      "key": "plain1",
+      "note": "",
+      "ratio": null,
+      "raw": "9.4",
+      "tex": "9.4",
+      "word": null
+    },
+    "plain10": {
+      "auxiliary": false,
+      "key": "plain10",
+      "note": "",
+      "ratio": null,
+      "raw": "7.6",
+      "tex": "7.6",
+      "word": null
+    },
+    "plain100": {
+      "auxiliary": false,
+      "key": "plain100",
+      "note": "",
+      "ratio": null,
+      "raw": "0.9",
+      "tex": "0.9",
+      "word": null
+    },
+    "plain1000": {
+      "auxiliary": false,
+      "key": "plain1000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.1",
+      "tex": "0.1",
+      "word": null
+    },
+    "sharedMatches": {
+      "auxiliary": false,
+      "key": "sharedMatches",
+      "note": "",
+      "ratio": null,
+      "raw": "393",
+      "tex": "393",
+      "word": "three hundred ninety-three"
+    },
+    "stageMatches": {
+      "auxiliary": false,
+      "key": "stageMatches",
+      "note": "",
+      "ratio": null,
+      "raw": "429",
+      "tex": "429",
+      "word": "four hundred twenty-nine"
+    },
+    "wa": {
+      "auxiliary": false,
+      "key": "wa",
+      "note": "",
+      "ratio": null,
+      "raw": "1.4",
+      "tex": "1.4",
+      "word": null
+    },
+    "wb": {
+      "auxiliary": false,
+      "key": "wb",
+      "note": "",
+      "ratio": null,
+      "raw": "5.8",
+      "tex": "5.8",
+      "word": null
+    },
+    "wfive": {
+      "auxiliary": false,
+      "key": "wfive",
+      "note": "",
+      "ratio": null,
+      "raw": "21.3",
+      "tex": "21.3",
+      "word": null
+    },
+    "wten": {
+      "auxiliary": false,
+      "key": "wten",
+      "note": "",
+      "ratio": null,
+      "raw": "28.4",
+      "tex": "28.4",
+      "word": null
+    },
+    "wtwo": {
+      "auxiliary": false,
+      "key": "wtwo",
+      "note": "",
+      "ratio": null,
+      "raw": "9.9",
+      "tex": "9.9",
+      "word": null
+    }
+  }
+}

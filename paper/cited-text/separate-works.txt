@@ -1,0 +1,419 @@
+Passages of five separate works of the author that are not yet public, copied unchanged from their statements and proofs.
+The paper refers to them under "Own separate work". A line [...] marks an omission. No proof of the paper rests on them.
+
+Notation for work 4, outside the extracts. In the table in Section 9, C1 uses
+the rectangle M = [−0.3, 0] × [2.5, 5.5] in the (z, R) plane. In C1 and C4,
+L0 = 1.10929190 and V0 = 1 − 1/L0.
+
+========================================================================
+1. Identical enzymes at fixed doses
+Finding: dose-blind-rate-law-minimax-accuracy-enzymatic-c-synthesis
+SHA-256 of the file with the statement: 563e21cf1d64fecb8605317c0b2e0a52129af193d65c519cacc5140092953f69
+
+## Definitions
+
+**Full model.** Fix k_on, k_cat, E > 0, k_off >= 0 (the kinetic constants) and a dose S0 > 0. Put K_M = (k_off + k_cat)/k_on. For L >= 1 and 1 <= i <= L let v_i = k_on S_{i-1}(E - C_i) - k_off C_i, and
+
+S_0' = -v_1, S_i' = k_cat C_i - v_{i+1} (1 <= i <= L-1), S_L' = k_cat C_L, C_i' = v_i - k_cat C_i (1 <= i <= L),
+
+with S_0(0) = S0 and all other variables 0 at t = 0.
+
+**Reduced models with N stages.** F is the set of f in C^2([0,infinity)) with f(0) = 0 and f' > 0 on [0,infinity). For f in F and an integer N >= 1,
+
+x_0' = -f(x_0), x_i' = f(x_{i-1}) - f(x_i) (1 <= i <= N-1), x_N' = f(x_{N-1}),
+
+with x_0(0) = S0 and all other x_i(0) = 0. The law f may depend on the kinetic constants, but not on S0 or L.
+
+**Errors.** A *stage plan* is a sequence N = (N_L)_{L>=1} of positive integers; it may depend on the kinetic constants, not on S0. Put
+
+E_L(f,N;S0) = sup_{t>=0} |S_L(t) - x_{N_L}(t)|/S0, e(f,N) = sup_{S0>0} limsup_{L->infinity} E_L(f,N;S0).
+
+The limit L -> infinity is taken before the supremum over doses. The plan N_L = L is the usual reduction with one variable per enzyme.
+
+**Constants.**
+- c = k_cat E/(K_M+E).
+- r^2 = (1 - 2 k_cat E/(k_on (E+K_M)^2))^(-1). One has 1 < r^2 <= 2, with r^2 = 2 iff k_off = 0 and E = K_M; every value in (1,2] occurs.
+- R = 2 r^2 K_M S0/(K_M+E)^2.
+- f_tQ(u) = (k_cat/2)(E+K_M+u - sqrt((E+K_M+u)^2 - 4Eu)), the total quasi-steady-state law. It is in F, with f_tQ'(0) = c and f_tQ''(0) = -2cK_M/(K_M+E)^2.
+- Phi is the standard normal CDF; P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for real q != 0, and P(z,0) = Phi(z).
+- For x > 1: delta(x) = sup_{z real} [Phi(z) - Phi(z/sqrt(x))].
+
+**The function W.** For x > 1 let lambda_x be the solution lambda in (1,infinity) of
+
+sup_{R>0, z real} [P(z,R) - P(z/sqrt(x), lambda R/x)] = 1 - 1/lambda.   (*)
+
+(Existence and uniqueness are part of the theorem.) Put W(x) = 1 - 1/lambda_x for x > 1, W(1) = 0, and W(x) = W(1/x) for 0 < x < 1.
+
+## Theorem
+
+Fix any kinetic constants.
+
+**(0) Limit law.** Let rho > 0, N_L = rho L + o(sqrt(L)), f in F and S0 > 0. If f'(0) != rho c, then E_L(f,N;S0) -> 1. If f'(0) = rho c, put x = r^2/rho and lambda = f''(0)/(rho^2 f_tQ''(0)); then
+
+E_L(f,N;S0) -> sup_{z real} |P(z,R) - P(z/sqrt(x), lambda R/x)|.
+
+**(A) Exactness criterion.** Let f be in F and let N be any stage plan. The following are equivalent:
+1. E_L(f,N;S0) -> 0 as L -> infinity for at least one dose S0 > 0;
+2. E_L(f,N;S0) -> 0 as L -> infinity for every dose S0 > 0;
+3. N_L = r^2 L + o(sqrt(L)), f'(0) = r^2 f_tQ'(0) and f''(0) = r^4 f_tQ''(0).
+
+In particular f(u) = f_tQ(r^2 u) with N_L = ceil(r^2 L) has error tending to 0 at every dose. No plan with N_L = L has this property, for any kinetic constants, and N_L = 2L admits it if and only if k_off = 0 and E = K_M.
+
+**(B) Exact minimax error for every stage density.** For every x > 1, equation (*) has exactly one solution lambda_x in (1,infinity), and 1 < lambda_x < min(2,x). For every rho > 0 and every stage plan with N_L = rho L + o(sqrt(L)),
+
+min_{f in F} e(f,N) = W(rho/r^2).
+
+The minimum is attained by f in F if and only if f'(0) = rho f_tQ'(0) and f''(0) = Lambda rho^2 f_tQ''(0), where Lambda = lambda_{r^2/rho} if rho < r^2, Lambda = 1 if rho = r^2, and Lambda = 1/lambda_{rho/r^2} if rho > r^2. One minimizer is f(u) = c rho u/(1 + Lambda K_M rho u/(K_M+E)^2).
+
+[...]
+
+**(C) Shape of W.** W is continuous on (0,infinity) and strictly increasing on [1,infinity), W(1) = 0, W(x) -> 1/2 as x -> infinity, delta(x) < W(x) < 1/2 for x > 1, and W(xy) <= W(x) + W(y) for all x, y > 0.
+
+[...]
+
+SHA-256 of the file with the proof: 3be601ec394d22d0bcfc6391b48d81fa20657b8de52b2f723c9755895aa43651
+
+D(z,R) = P(z,R) - P(y,q), A(n,lambda) = sup_{R>0,z} D, B(n,lambda) = sup_{R>0,z}(-D).
+
+[...]
+
+**Lemma 7.1.** B(n,lambda) >= 1-1/lambda for n > 1, lambda > 1.
+
+*Proof.* Take z = -sqrt(2R), R -> infinity. As Phi(z) <= e^{-R}/2, P(z,R) <= log(3/2)/R -> 0. As log Phi(y) = -R/n + O(log R), P(y,q) >= 1 + log Phi(y)/q -> 1 - 1/lambda. ∎
+
+**Proposition 7.2.** Let n > 1, 1 < lambda <= n and W0 := 1-1/lambda >= delta(n). Then B(n,lambda) = 1-1/lambda.
+
+*Proof.* We show P(y,q) - P(z,R) <= W0 for all z and R > 0.
+
+*z >= 0.* By (P1) and (P3), P(z/sqrt(n),lambda R/n) <= P(z,lambda R) <= P(z,R) + 1 - 1/lambda.
+
+*z < 0: reduction to relative entropies.* For fixed z let
+
+Psi(R) = (n/lambda)J(y,lambda R/n) - J(z,R) - W0 R = R[P(y,q)-P(z,R)-W0].
+
+Psi(0) = 0, Psi'(R) = p_a - p_b - W0, and Psi' -> -W0 < 0 as R -> infinity. So the maximum of Psi over [0,infinity) is at R = 0, where it is 0, or at some R > 0 with p_a = p_b + W0. In the second case, by (6.1) and (n/lambda)q = R,
+
+Psi(R) = R(p_a-p_b-W0) - (n/lambda)KL(p_a|a) + KL(p_b|b) = KL(p_b|b) - (n/lambda)KL(p_b+W0|a).
+
+Here p_b >= b, and p_b < 1 - W0 = 1/lambda because p_a < 1. So it is enough to prove
+
+lambda KL(p|b) <= n KL(p+W0|a) whenever b <= p <= 1/lambda.   (7.1)
+
+*Proof of (7.1).* Fix p in (0,1/lambda] and let
+
+F(v) = n KL(p+W0|Phi(-v)) - lambda KL(p|Phi(-sqrt(n)v)), v >= v_p,
+
+where v_p = 0 if p >= 1/2, and otherwise v_p > 0 is defined by Phi(-sqrt(n)v_p) = p. The condition b <= p means v >= v_p. As (d/dv)KL(P'|Phi(-v)) = (P'-Phi(-v))mu(v),
+
+F'(v) = sqrt(n) L(p), L(p) = sqrt(n)(p+W0-a)mu(v) - lambda(p-b)mu(sqrt(n)v).
+
+For fixed v, L is affine in p. At p = b, L = sqrt(n)(W0-(a-b))mu(v) >= 0, because a-b <= delta(n) <= W0. At p = 1/lambda we have p + W0 = 1 and
+
+L = sqrt(n)(1-a)mu(v) - (1-lambda b)mu(sqrt(n)v) >= sqrt(n)h(v) - h(sqrt(n)v) >= 0
+
+by (1-a)mu(v) = h(v), (1-b)mu(sqrt(n)v) = h(sqrt(n)v), lambda >= 1 and (T1). So L >= 0 for all p in [b,1/lambda], and F is nondecreasing on [v_p,infinity). At v = v_p > 0 the second term of F vanishes, so F(v_p) >= 0. If v_p = 0, then p >= 1/2 and F(0) = n KL(p+W0|1/2) - lambda KL(p|1/2) >= 0, since n >= lambda and KL(.|1/2) increases on [1/2,1]. So F >= 0. ∎
+
+[...]
+
+========================================================================
+2. Several enzyme types, exactness and least error at fixed doses
+Finding: dose-blind-rate-law-minimax-a-split-c8676fee5374-prove
+SHA-256 of the file with the statement: ef2a27d5d02bb1c446ccf84bb54b136df78781b5d925b1597107108674481143
+
+## Setting
+
+**Enzyme types.** Let P >= 1 be an integer. Type j (1 <= j <= P) has constants k_on,j > 0, k_cat,j > 0, E_j > 0, k_off,j >= 0, and K_j = (k_off,j + k_cat,j)/k_on,j.
+
+**Arrangement.** A sequence j(1), j(2), ... in {1,...,P} assigns a type to each enzyme position. It has proportions p_j > 0 with p_1 + ... + p_P = 1 and *bounded discrepancy*: there is a constant B such that for every L >= 1 and every j, the number of i <= L with j(i) = j differs from p_j L by at most B. (Every periodic sequence in which all types occur has this property.)
+
+**Full model.** For a dose S0 > 0 and an integer L >= 1, and for 1 <= i <= L, let
+
+- v_i = k_on,j(i) S_{i-1} (E_{j(i)} - C_i) - k_off,j(i) C_i,  J_i = k_cat,j(i) C_i.
+
+The pathway of the first L enzymes is
+
+- S_0' = -v_1;  S_i' = J_i - v_{i+1} for 1 <= i <= L-1;  S_L' = J_L;  C_i' = v_i - J_i for 1 <= i <= L,
+
+with S_0(0) = S0 and all other variables 0 at t = 0. (Primes on these variables are time derivatives.)
+
+**Reduced model.** F is the set of twice continuously differentiable f on [0,infinity) with f(0) = 0 and f'(u) > 0 for all u >= 0. For f in F and an integer n >= 1 the reduced chain with n stages is
+
+- x_0' = -f(x_0);  x_i' = f(x_{i-1}) - f(x_i) for 1 <= i <= n-1;  x_n' = f(x_{n-1}),
+
+with x_0(0) = S0 and all other x_i(0) = 0. A *stage plan* is a sequence N = (N_L)_{L>=1} of positive integers. Both f and N may depend on the enzyme constants and on the arrangement, but not on S0, and f does not depend on L.
+
+**Errors.** E_L(f,N;S0) = sup_{t>=0} |S_L(t) - x_{N_L}(t)|/S0, where the reduced chain has n = N_L stages, and
+
+- e(f,N) = sup_{S0>0} limsup_{L->infinity} E_L(f,N;S0).
+
+In e(f,N) each dose is held fixed while L -> infinity, and one law f serves all doses. The *least fixed-dose error* for a stage plan N is min_{f in F} e(f,N), the minimum in part (2) of the theorem. It is not the least error at one prescribed dose S0 with a law fitted to that dose.
+
+**Averages.** tau_j = (E_j + K_j)/(k_cat,j E_j);  r_j^2 = 1/(1 - 2 k_cat,j E_j/(k_on,j (E_j + K_j)^2)), which lies in (1,2];  taubar = sum_j p_j tau_j;  rho* = taubar^2/(sum_j p_j tau_j^2/r_j^2), which lies in (0,2].
+
+**Homogenised law.** For 0 <= J < min_j k_cat,j E_j put ubar(J) = sum_j p_j [J/k_cat,j + K_j J/(k_cat,j E_j - J)], an increasing bijection onto [0,infinity). Fbar denotes its inverse. Fbar belongs to F, Fbar'(0) = 1/taubar and Fbar''(0) = -taubar^(-3) sum_j 2 p_j K_j/(k_cat,j E_j)^2.
+
+**Mismatch function.** Phi is the standard normal distribution function. For real z,
+
+- P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for real q != 0,  P(z,0) = Phi(z)
+
+(unrelated to the integer P). For x > 1 let lambda_x be the unique lambda in (1,infinity) with
+
+- sup_{R>0, z real} [P(z,R) - P(z/sqrt(x), lambda R/x)] = 1 - 1/lambda.
+
+Put W(x) = 1 - 1/lambda_x for x > 1, W(1) = 0, W(x) = W(1/x) for 0 < x < 1. For rho > 0 put Lambda = lambda_{rho*/rho} if rho < rho*, Lambda = 1 if rho = rho*, Lambda = 1/lambda_{rho/rho*} if rho > rho*.
+
+o(sqrt(L)) denotes a quantity whose quotient by sqrt(L) tends to 0 as L -> infinity.
+
+## Theorem
+
+Let a pathway have finitely many enzyme types with proportions p_1,...,p_P > 0 and an arrangement of bounded discrepancy.
+
+**(0) Well-posedness of W.** For every x > 1 the equation defining lambda_x has exactly one solution in (1,infinity), and 1 < lambda_x < 2. Hence 0 < W(x) < 1/2 for every x != 1.
+
+**(1) Exactness.** For f in F and any stage plan N the following are equivalent:
+
+- (a) E_L(f,N;S0) -> 0 as L -> infinity for one dose S0 > 0;
+- (b) E_L(f,N;S0) -> 0 as L -> infinity for every dose S0 > 0;
+- (c) N_L = rho* L + o(sqrt(L)), f'(0) = rho* Fbar'(0) and f''(0) = (rho*)^2 Fbar''(0).
+
+In particular f(u) = Fbar(rho* u) with N_L the least integer >= rho* L is exact at every dose.
+
+**(2) Minimax error.** For every rho > 0 and every stage plan with N_L = rho L + o(sqrt(L)),
+
+- min_{f in F} e(f,N) = W(rho/rho*),
+
+and f attains the minimum if and only if f'(0) = rho Fbar'(0) and f''(0) = Lambda rho^2 Fbar''(0). Thus the order in which the enzymes occur has no effect on the limiting errors.
+
+[...]
+
+========================================================================
+3. Several enzyme types, rate of convergence at fixed doses
+Finding: dose-blind-rate-law-minimax-a-split-c8676fee5374-synthesis
+SHA-256 of the file with the statement: 851fae6505cc0123ff65c4dce03a6201a8a8255a624ee20894c327a019304615
+
+## Setting
+
+**Enzyme types.** Let P >= 1 be an integer. Type j (1 <= j <= P) has constants k_on,j > 0, k_cat,j > 0, E_j > 0, k_off,j >= 0, and K_j = (k_off,j + k_cat,j)/k_on,j.
+
+**Arrangement.** A sequence j(1), j(2), ... in {1,...,P} assigns a type to each enzyme position. It has proportions p_j > 0, p_1 + ... + p_P = 1, and *bounded discrepancy*: there is a constant B such that for every L >= 1 and every j the number of i <= L with j(i) = j differs from p_j L by at most B. (Every periodic sequence in which all types occur has this property.)
+
+**Full model.** For a dose S0 > 0 and an integer L >= 1, and for 1 <= i <= L, let
+
+- v_i = k_on,j(i) S_{i-1} (E_{j(i)} - C_i) - k_off,j(i) C_i,  J_i = k_cat,j(i) C_i.
+
+The pathway of the first L enzymes is
+
+- S_0' = -v_1;  S_i' = J_i - v_{i+1} for 1 <= i <= L-1;  S_L' = J_L;  C_i' = v_i - J_i for 1 <= i <= L,
+
+with S_0(0) = S0 and all other variables 0 at t = 0 (primes on these variables are time derivatives). S_L is the final product.
+
+**Reduced model.** F_3 is the set of twice continuously differentiable f on [0,infinity) with f(0) = 0 and f'(u) > 0 for all u >= 0 which are three times continuously differentiable on some interval [0,eta), eta > 0, with |f'''(u) - f'''(0)| <= M u^alpha there for some M and some alpha in (0,1]. For f in F_3 and an integer n >= 1 the reduced chain with n stages is
+
+- x_0' = -f(x_0);  x_i' = f(x_{i-1}) - f(x_i) for 1 <= i <= n-1;  x_n' = f(x_{n-1}),
+
+with x_0(0) = S0 and all other x_i(0) = 0. A *stage plan* is a sequence N = (N_L)_{L>=1} of positive integers. f and N may depend on the enzyme constants and the arrangement; f does not depend on L.
+
+**Error.** E_L(S0) = E_L(f,N;S0) = sup_{t>=0} |S_L(t) - x_{N_L}(t)|/S0, where the reduced chain has n = N_L stages.
+
+**Constants of one type** (index j omitted):
+
+- tau = (E + K)/(k_cat E),  h = 1/(k_on k_cat E),  v = tau^2 - 2h (which is > 0),
+- b = K/(k_cat E)^2,  d = 1/(k_on (k_cat E)^2),  g = K/(k_cat E)^3.
+
+**Averages.** taubar = sum_j p_j tau_j, V = sum_j p_j v_j, bbar = sum_j p_j b_j, gbar = sum_j p_j g_j, and
+
+- rho* = taubar^2/V,  c = 2 bbar/V,
+- mbar = sum_j p_j [ g_j - c tau_j b_j + c^2 tau_j^3/6 + c d_j/2 - c^2 tau_j h_j/2 ],
+- theta* = (taubar/V^3)(4 bbar^2 - 6 taubar mbar),
+- q* = mbar - gbar + 4 bbar^2/(3 taubar).
+
+**Homogenised law.** For 0 <= J < min_j k_cat,j E_j let ubar(J) = sum_j p_j [J/k_cat,j + K_j J/(k_cat,j E_j - J)], an increasing bijection onto [0,infinity), and let Fbar be its inverse. Then u -> Fbar(rho* u) belongs to F_3.
+
+[...]
+
+**Dose functions.** Phi and phi are the standard normal distribution function and density. For S0 > 0 put a = 1 - exp(-c S0), which lies in (0,1), and
+
+- P(z) = P_{S0}(z) = -(1/(c S0)) log(1 - a Phi(z)) for real z (an increasing function from 0 to 1, unrelated to the integer P),
+- A(S0) = integral over the real line of (a/(1 - a Phi(z)))^2 phi(z)^3 dz,
+- chi(S0) = V^(-1/2) max_z P_{S0}'(z).
+
+**Condition (X)** denotes the pair of equations f'(0) = taubar/V and f''(0) = -2 bbar taubar/V^2. (Equivalently f'(0) = rho* Fbar'(0) and f''(0) = (rho*)^2 Fbar''(0).)
+
+[...]
+
+**(4) The homogenised law.** For f(u) = Fbar(rho* u) and N_L the least integer >= rho* L,
+
+- lim_{L->infinity} (sqrt(L)/log L) E_L(S0) = chi(S0) A(S0) |q*|/(c^2 V) for every S0 > 0,
+
+[...]
+
+========================================================================
+4. One stage per enzyme at fixed doses
+Finding: dose-blind-rate-law-minimax-accuracy-enzymatic-c-disprove
+SHA-256 of the file with the statement: 3107947e94760a8afa103655124fc8a8d468f9a674a9d1831c2802684543566a
+
+## Definitions
+
+**Full model.** Fix k_on, k_cat, E > 0, k_off >= 0 and S0 > 0; K_M = (k_off + k_cat)/k_on. For L >= 1 and 1 <= i <= L let v_i = k_on S_{i-1}(E - C_i) - k_off C_i, and
+
+S_0' = -v_1, S_i' = k_cat C_i - v_{i+1} (1 <= i <= L-1), S_L' = k_cat C_L, C_i' = v_i - k_cat C_i (1 <= i <= L),
+
+with S_0(0) = S0 and all other variables 0 at t = 0.
+
+**Reduced models.** F is the set of f in C^2([0,infinity)) with f(0) = 0 and f' > 0 on [0,infinity). For f in F,
+
+x_0' = -f(x_0), x_i' = f(x_{i-1}) - f(x_i) (1 <= i <= L-1), x_L' = f(x_{L-1}),
+
+with x_0(0) = S0 and all other x_i(0) = 0. The law f may depend on the kinetic constants, not on S0 or L.
+
+**Errors.** E_L(f;S0) = sup_{t>=0} |S_L(t) - x_L(t)|/S0 and e(f) = sup_{S0>0} limsup_{L->infinity} E_L(f;S0), in this order of limits.
+
+**Constants.**
+- c = k_cat E/(K_M+E).
+- r = (1 - 2 k_cat E/(k_on (E+K_M)^2))^(-1/2). One has 1 < r <= sqrt(2), with r = sqrt(2) iff k_off = 0 and E = K_M.
+- R = 2 r^2 K_M S0/(K_M+E)^2.
+- f_tQ(u) = (k_cat/2)(E+K_M+u - sqrt((E+K_M+u)^2 - 4Eu)); f_tQ'(0) = c and f_tQ''(0) = -2cK_M/(K_M+E)^2.
+- lambda_f = f''(0)/f_tQ''(0) for f in F.
+- Phi is the standard normal CDF; P(z,q) = (1/q) log(Phi(-z) + e^q Phi(z)) for q != 0, and P(z,0) = Phi(z).
+
+## Theorem
+
+**(0) Constants.** The equation
+
+sup_{R>0, z real} [P(z,R) - P(z/sqrt(2), lambda R/2)] = 1 - 1/lambda
+
+has exactly one solution lambda* in (1,infinity). With V* = 1 - 1/lambda*,
+
+1.1092919004 < lambda* < 1.1092919005 and 0.0985240227 < V* < 0.0985240229.
+
+**(a) Limit law.** Let f be in F and S0 > 0.
+- If f'(0) != c, then E_L(f;S0) -> 1 as L -> infinity.
+- If f'(0) = c, then E_L(f;S0) -> sup_{z real} |P(z,R) - P(z/r, lambda_f R/r^2)|.
+
+**(b) Minimax constant.** The supremum over all (k_on, k_cat, E, k_off) of inf_{f in F} e(f) equals V*, and it is attained when k_off = 0 and E = K_M.
+
+**(c) One explicit law.** For every choice of kinetic constants, f*(u) = c u/(1 + lambda* K_M u/(K_M+E)^2) lies in F and satisfies e(f*) <= V*. When k_off = 0 and E = K_M, 0.1225557 < e(f_tQ) < 0.1225558.
+
+**(d) Extremal cases.**
+- inf_{f in F} e(f) = V* if and only if k_off = 0 and E = K_M; for all other kinetic constants it is strictly smaller.
+- If k_off = 0 and E = K_M, a law f in F satisfies e(f) = V* if and only if f'(0) = c and f''(0) = lambda* f_tQ''(0).
+
+Consequently, no kinetic constants satisfy inf_{f in F} e(f) > V*, and no law f in F has e(f) < V* when k_off = 0 and E = K_M.
+
+[...]
+
+SHA-256 of the file with the proof: 6cbcfe572397567120709cce3a1aa047fbe687f3bf17f64331db5eeac795b6f1
+
+A(r,lambda) = sup_{R>0,z}[P(z,R)-P(z/r,lambda R/r^2)], B(r,lambda) = sup_{R>0,z}[P(z/r,lambda R/r^2)-P(z,R)].
+
+[...]
+
+**Lemma 7.1.** B(r,lambda) >= 1-1/lambda for all lambda > 1 and all r.
+
+*Proof.* Take z = -sqrt(2R), R -> infinity. As Phi(z) <= e^{-R}/2, P(z,R) <= log(3/2)/R -> 0. As log Phi(z/r) = -R/r^2 + O(log R), P(z/r,lambda R/r^2) -> 1 - 1/lambda. ∎
+
+**Lemma 7.2.** Phi(z/r)^{r^2} <= Phi(z) for r >= 1 and all z.
+
+*Proof.* For z >= 0, Phi(z/r)^{r^2} <= Phi(z/r) <= Phi(z). For z = -y < 0 let k(y) = -log Phi(-y) and h = k' = phi(y)/Phi(-y), where phi is the normal density. We need k(y)/y^2 to be decreasing, i.e. 2k - yk' > 0. At y = 0 this is 2 log 2. Its derivative is k' - yk'' = h(1-y(h-y)), which is positive because h < y + 1/y (Mills). ∎
+
+## 8. The two one-sided bounds
+
+**Proposition 8.1.** If 1.105 <= lambda <= 1.11 and 1 < r <= sqrt2, then B(r,lambda) = 1 - 1/lambda.
+
+*Proof.* ">=" is Lemma 7.1. For "<=":
+
+*z >= 0.* By (P1) and (P3), P(z/r,lambda R/r^2) <= P(z,lambda R) <= P(z,R) + 1-1/lambda.
+
+*z < 0, q := lambda R/r^2 >= 22.* Put n = r^2 in (1,2], a = Phi(z/r) <= 1/2, X = e^{R/n}. By Lemma 7.2, Phi(z) >= a^n, so
+e^{qP(z,R)} >= (1-a^n+a^nX^n)^{lambda/n}.
+Weighted AM-GM with weights 1-1/lambda and 1/lambda gives
+X^{-n/lambda}(1-a^n) + X^{n(1-1/lambda)}a^n >= [(1-a^n)/(1-1/lambda)]^{1-1/lambda}[lambda a^n]^{1/lambda},
+since the powers of X cancel. Raising to the power lambda/n,
+X^{lambda-1}(1-a^n+a^nX^n)^{lambda/n} >= M a X^lambda, M = [(1-a^n)^{lambda-1} lambda^lambda/(lambda-1)^{lambda-1}]^{1/n}.
+As 1-a^n >= 1/2, n <= 2, and lambda log(lambda) - (lambda-1)log(2(lambda-1)) is positive and increasing for 1.105 <= lambda < 2, M >= 1.146. On the other side e^{qP(z/r,q)} = 1-a+aX^lambda <= 1 + aX^lambda, where X^lambda = e^q.
+ - If 0.146 a e^q >= 1, then e^{qP(z/r,q)} <= M a X^lambda <= e^{q(1-1/lambda)} e^{qP(z,R)}, which is the claim, because X^{lambda-1} = e^{q(1-1/lambda)}.
+ - If 0.146 a e^q < 1, then P(z/r,q) <= log(1+1/0.146)/22 < 1-1/1.105 <= 1-1/lambda.
+
+*z < 0, q <= 22.* For z <= -12, P(z/r,q) <= (e^{22}-1)/22 · Phi(-12/sqrt2) < 10^{-6}. For -12 <= z <= 0, certificate C3 gives P(z/r,q)-P(z,R) < 1-1/1.105. ∎
+
+[...]
+
+## 9. Computer-checked statements
+
+Put D_lambda(z,R) = P(z,R) - P(z/sqrt2,lambda R/2) and rho = 1/r^2.
+
+| | domain | statement |
+|---|---|---|
+| C1 | -10.4<=z<=0, 0<R<=53, 1/2<=rho<=1, (z,R) not in M | P(z,R)-P(z sqrt(rho),L0 R rho) < V0-10^{-6} |
+| C2 | -0.3<=y<=0, 1.105·2.5/2<=q<=1.11·5.5 | \|y\|P_y - 2qP_q < 0 |
+| C3 | -12<=z<=0, 0<q<=22, 1/2<=rho<=1, 1.105<=lambda<=1.11 | P(z sqrt(rho),q)-P(z,q/(lambda rho)) < 1-1/1.105-10^{-6} |
+| C4 | [-10.4,0]x(0,53] and [0,1.9]x(0,14], outside N (resp. N1) | D_{L0} < V0-4·10^{-5} (resp. D_1 < 0.1225) |
+| C5 | N = [-0.2,0.02]x[3.1,4.3]; N1 = [-1.2,-0.93]x[5.5,7] | D_lambda has negative definite Hessian on N for lambda in [1.1092919,1.109292]; D_1 has negative definite Hessian on N1 |
+
+**Method.** C1-C4: P is increasing in both arguments, so on a cell an upper bound for a difference of two values of P is obtained from its corners. Cells are bisected until the bound holds. In C2,
+|y|P_y = |y|(e^q-1)phi(y)/(qU), q P_q = Phi(y)e^q/U - P with U = 1+(e^q-1)Phi(y),
+and each factor is monotone. Double-precision rounding (below 10^{-11} here) is covered by the slack of at least 10^{-6}. C5 evaluates the closed-form second derivatives of P in interval arithmetic with outward padding on a 1000 x 1000 grid of cells.
+
+**Enclosures.** Outside the boxes of C4, D_lambda with lambda >= 1 is small at r = sqrt2: for z >= 1.85 it is at most 1-Phi(1.85/sqrt2) < 0.0955; for z >= 0 and R >= 14 it is at most 2 log 2/(lambda R), which is < 0.0894 for lambda >= L0 and < 0.0991 for lambda = 1; for z < 0 and R >= 53, or z <= -10.4 and R <= 53, use the bounds in the proof of Proposition 8.2, which hold for r = sqrt2 and lambda >= 1. So for lambda in [L0,1.109292], any value of D_lambda exceeding V0-4·10^{-5} occurs in N, and for lambda = 1 any value exceeding 0.1225 occurs in N1. On these boxes concavity gives, for any point x,
+
+D(x) <= sup D <= D(x) + |grad D(x)|·diam.
+
+With 40-digit arithmetic at the numerical critical point this shows A(sqrt2,l) > 1-1/l for l = 1.1092919004 and A(sqrt2,u) < 1-1/u for u = 1.1092919005, hence l < lambda* < u and the stated bounds on V*. The supremum at lambda* is attained in N, near z = -0.0901896, R = 3.646971. For lambda = 1, A(sqrt2,1) = 0.12255570..., attained near z = -1.064297, R = 6.183642.
+
+**Corroboration only.** `verify.py` also integrates both chains. For k_off = 0, E = K_M = 1, S0 = 3.4 it finds E_64 = 0.0958 and E_256 = 0.1036 for f_tQ (limit 0.1155), and 0.0959 and 0.0970 for f* (limit 0.0985). A second test has k_off > 0. These runs are not used in the proof.
+
+[...]
+
+========================================================================
+5. All doses at once, laws that may differ from stage to stage and depend on L
+Finding: dose-blind-rate-law-minimax-a-split-82ca2b2dbe7c-synthesis
+SHA-256 of the file with the statement: 561f41a56440ef811a7fa0404db1661b2538d3fa38073502ac3c7db8fb54500a
+
+## Full pathway
+Fix kinetic constants k_on, k_cat, E > 0 and k_off ≥ 0 and put K_M = (k_off + k_cat)/k_on. For a dose S0 > 0 and an integer L ≥ 1 let, for 1 ≤ i ≤ L, v_i = k_on S_{i−1}(E − C_i) − k_off C_i, and consider
+
+- S_0' = −v_1; S_i' = k_cat C_i − v_{i+1} for 1 ≤ i ≤ L−1; S_L' = k_cat C_L;
+- C_i' = v_i − k_cat C_i for 1 ≤ i ≤ L;
+
+with S_0(0) = S0 and all other variables 0 at t = 0. (S_i is the amount of the i-th substrate, C_i of the i-th enzyme–substrate complex, S_L of the final product; a prime is the time derivative.)
+
+## Reduced chains with individually tuned stages
+F is the set of twice continuously differentiable f : [0,∞) → ℝ with f(0) = 0 and f'(u) > 0 for all u ≥ 0. For n ≥ 1 and rate laws f_1, …, f_n ∈ F the reduced chain with n stages is
+
+- x_0' = −f_1(x_0); x_i' = f_i(x_{i−1}) − f_{i+1}(x_i) for 1 ≤ i ≤ n−1; x_n' = f_n(x_{n−1});
+
+with x_0(0) = S0 and all other x_i(0) = 0. The laws may differ from stage to stage. They may depend on the kinetic constants, on L and on n. They may **not** depend on the dose S0.
+
+## Best worst-dose error
+For L, n ≥ 1 let
+
+ 𝒱_L(n) = inf_{f_1,…,f_n ∈ F} sup_{S0>0} sup_{t≥0} |S_L(t) − x_n(t)| / S0.
+
+So 𝒱_L(n) is the infimum of the worst-case errors achievable by dose-blind chains with n stages for the pathway with L enzymes, where the error is that in the final product, as a fraction of the dose, and the worst case is over all doses and times. It is not claimed that some chain attains this infimum. For ε > 0 let N_ε(L) = min{n ≥ 1 : 𝒱_L(n) ≤ ε} (= +∞ if there is no such n).
+
+## Constants
+- c = k_cat E/(K_M + E) and r > 0 is the positive square root of r² = 1/(1 − 2k_cat E/(k_on(E + K_M)²)). One has 1 < r² ≤ 2, and r² = 2 exactly when k_off = 0 and k_cat = k_on E.
+- f_tQ(u) = (k_cat/2)(E + K_M + u − √((E + K_M + u)² − 4Eu)), u ≥ 0 (the total quasi-steady-state law; it belongs to F).
+- Φ is the standard normal distribution function.
+
+## Theorem
+Let k_on, k_cat, E > 0 and k_off ≥ 0 be arbitrary, and let (n_L)_{L≥1} be any sequence of positive integers. All limits are for L → ∞.
+
+[...]
+
+**(B) The exactness threshold.** 𝒱_L(n_L) → 0 if and only if liminf_L n_L/L ≥ r².
+
+**(C) Bounds between the thresholds.** If n_L/L → ρ ∈ [0, r²], then
+
+ sup_{z≥0} [Φ(z) − 1/2 − z√(2ρ)/r] ≤ liminf_L 𝒱_L(n_L) ≤ limsup_L 𝒱_L(n_L) ≤ 1 − ρ/r²,
+
+and liminf_L 𝒱_L(n_L) > 0 whenever ρ < r². If 0 < ρ ≤ r² and n_L ≤ r²L for all L, the upper bound 1 − ρ/r² is already guaranteed by n_L identical stages with the explicit law f(u) = (n_L/(r²L)) f_tQ(r²u): the limsup of their worst-dose error is at most 1 − ρ/r².
+
+[...]
+
+SHA-256 of the file with the proof: 67a37a963a28ba6814cff8289ac309f2fd1388a464e15b50f22e7064f5d6748b
+
+**Proposition 16 (identical stages).** Let n_L/L → ρ ∈ (0,r²], n_L ≤ r²L, and x_L = r²L/n_L ≥ 1.
+(i) The chain with n_L identical stages with law f(u) = f_tQ(r²u)/x_L has limsup_L sup_{S0,t} error ≤ 1−ρ/r².
+
+[...]

@@ -1,0 +1,55 @@
+Source: https://tbb.bio.uu.nl/rdb/pdf/Borghans_bmb96.pdf
+DOI: 10.1007/BF02458281
+SHA-256 of the PDF read: 9c87e8d4ece62e00fdf28ef24d14ac1479e99b4a3b3ccefcc4d77b7ced1a4d0f
+Extract by pdftotext -layout, unchanged. The scan garbles symbols: the total substrate is printed there as S with a bar.
+
+-----
+2.1. The efsects of replacingfree by total substrate concentration. In condi-
+tions of enzyme excess, when (11) and hence the standard QSSA are not
+expected to be valid we introduce the total substrate concentration $, where
+
+                                  s=s+c.                                          (12)
+3 rather than S will now be our substrate variable. The total substrate s
+cannot be depleted by the formation of complex. Because the validity of the
+classical QSSA depends strongly on negligible initial depletion of substrate
+(see the derivation of equation (ll)), this simple variable change is expected
+to have an important effect. We derive the conditions for the QSSA of this
+redefined “total substrate” model, which we term the tQSSA.
+   If we substitute s for S the governing equations become
+
+                     dS
+                     - = -k,C,                                                   (13a)
+                      dt
+                     dC
+                     dt   =k,[(E,,-C)(S-C)             -K,C],                   (13b)
+48   J. A. M. BORGHANS     et al.
+
+
+with initial conditions
+
+                               S(O)= s,,         C(0) = 0.          (1% b)
+
+Assuming dC/dt = 0 as before, but now using (13b), we find that C should
+be replaced by a solution of the quadratic
+
+                          C2-(Eo+K,+S)C+E,S=O.                          (15)
+
+The constraint C I E,, which follows from (5a) and the non-negativity of E,
+implies that (15) has a unique solution. (One takes the negative square root
+in the quadratic formula.)
+
+-----
+When the work reported here was essentially completed, we learned that
+there were antecedents for part of it. With precedent from the careful
+studies of Straus and Goldstein (1943) and Goldstein (19441 on
+                         EXTENDING        THE QUASI-STEADY   STATE APPROXIMATION       61
+
+
+enzyme-substrate-inhibitor    systems, Reiner (19691, Cha and Cha (1965)
+and Cha (1970) used total substrate concentration in pursuing the implica-
+tions of the QSS assumption dC/dt = 0. They thus employed (15) to
+determine C as a function of 3. They discussed different approximations of
+(15) in different parameter domains, but they never challenged the basic
+assumption dC/dt = 0. That this assumption could well be inappropriate
+was recognized by Lim (1973), who illustrated his assertion by a numerical
+example.
